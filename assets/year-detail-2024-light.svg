@@ -455,7 +455,7 @@
   <text x="688" y="318.0" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#64748B">Dec</text>
 
   <g clip-path="url(#barClip_2024_light)">
-    <rect x="26.0" y="328" width="354.0" height="7" fill="#1572B6"/><rect x="380.0" y="328" width="354.0" height="7" fill="#E34F26"/>
+    <rect x="26.0" y="328" width="233.6" height="7" fill="#3572A5"/><rect x="259.6" y="328" width="233.6" height="7" fill="#1572B6"/><rect x="493.3" y="328" width="240.7" height="7" fill="#E34F26"/>
   </g>
-  <circle cx="31" cy="348" r="4" fill="#1572B6"/><text x="40" y="352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">CSS (50%)</text><circle cx="196" cy="348" r="4" fill="#E34F26"/><text x="205" y="352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">HTML (50%)</text>
+  <circle cx="31" cy="348" r="4" fill="#3572A5"/><text x="40" y="352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">Python (33%)</text><circle cx="196" cy="348" r="4" fill="#1572B6"/><text x="205" y="352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">CSS (33%)</text><circle cx="361" cy="348" r="4" fill="#E34F26"/><text x="370" y="352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#334155">HTML (34%)</text>
 </svg>

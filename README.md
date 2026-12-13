@@ -217,7 +217,7 @@
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="./assets/year-2026-dark.svg">
         <source media="(prefers-color-scheme: light)" srcset="./assets/year-2026-light.svg">
-        <img alt="2026 GitHub Contributions — 26" src="./assets/year-2026-dark.svg" width="31%">
+        <img alt="2026 GitHub Contributions — 27" src="./assets/year-2026-dark.svg" width="31%">
       </picture>
     </a>
   </p>
@@ -235,7 +235,7 @@
         </picture>
       </p>
       <details open>
-        <summary><b>📅 2026 — Graph &amp; What I Built (26 Contributions • Active)</b></summary>
+        <summary><b>📅 2026 — Graph &amp; What I Built (27 Contributions • Active)</b></summary>
         <br/>
         <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2026-01-01&to=2026-12-31" target="_blank" rel="noreferrer">
           <picture>
@@ -249,6 +249,7 @@
           <li><b>2026-06-01:</b> Created <code>TeamAurevia6/Aurevia</code> (JavaScript)</li>
           <li><b>2026-12-11:</b> Created <code>Ecommerce-Performance-Dashboard</code> (Excel Data)</li>
           <li><b>2026-09-16:</b> Updated <code>3D_Portfolio</code> (TypeScript)</li>
+          <li><b>2026-12-13:</b> Updated <code>Itsme-Debapriya</code> (Python)</li>
         </ul>
       </details>
       <details>
@@ -283,7 +284,7 @@
         <ul>
           <li><b>2024-08-01:</b> Created <code>IBM-CLOUD</code> (GitHub)</li>
           <li><b>2024-12-12:</b> Created <code>Registration_Form</code> (CSS)</li>
-          <li><b>2024-12-15:</b> Created <code>Itsme-Debapriya</code> (GitHub)</li>
+          <li><b>2024-12-15:</b> Created <code>Itsme-Debapriya</code> (Python)</li>
           <li><b>2024-12-25:</b> Created <code>Responsive_Landing_Page</code> (HTML)</li>
         </ul>
       </details>
@@ -315,7 +316,7 @@
         </picture>
       </a>
       <br/><br/>
-      <sub>Total tracked (2024–2026): <b>120 contributions</b> across <b>19 repos</b>.</sub>
+      <sub>Total tracked (2024–2026): <b>121 contributions</b> across <b>19 repos</b>.</sub>
     </td>
   </tr>
 </table>
