@@ -257,7 +257,7 @@
     <li><b>2026-06-01:</b> Created <code>TeamAurevia6/Aurevia</code> (JavaScript)</li>
     <li><b>2026-12-11:</b> Created <code>Ecommerce-Performance-Dashboard</code> (Excel Data)</li>
     <li><b>2026-09-16:</b> Updated <code>3D_Portfolio</code> (TypeScript)</li>
-    <li><b>2026-12-13:</b> Updated <code>Itsme-Debapriya</code> (Python)</li>
+    <li><b>2026-12-13:</b> Updated <code>Itsme-Debapriya</code> (HTML)</li>
   </ul>
   <details>
     <summary><b>🗓️ Exact Dates with Contributions in 2026 (16 active days)</b></summary>
