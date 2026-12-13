@@ -307,16 +307,16 @@ def build_heatmap_and_monthly(year_str: str, yr_obj: dict, mode: str, t: dict, a
     jan1 = datetime.date(int(year_str), 1, 1)
     start_offset = (jan1.weekday() + 1) % 7
     parts = []
-    start_x = 54
-    start_y = 114
-    step = 12.6
-    cell = 9.8
+    start_x = 58
+    start_y = 116
+    step = 15.2  # 53 * 15.2 = 805.6 -> spans cleanly across 900px card!
+    cell = 11.4
 
     months_placed = set()
     month_names = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
     for d_idx, lbl in [(1, "Mon"), (3, "Wed"), (5, "Fri")]:
-        parts.append(f'<text x="26" y="{start_y + d_idx * step + 8.0:.1f}" font-family="{FONT}" font-size="9" fill="{t["text_muted"]}">{lbl}</text>')
+        parts.append(f'<text x="26" y="{start_y + d_idx * step + 9.0:.1f}" font-family="{FONT}" font-size="9.5" fill="{t["text_muted"]}">{lbl}</text>')
 
     for idx, entry in enumerate(days):
         pos = start_offset + idx
@@ -330,32 +330,32 @@ def build_heatmap_and_monthly(year_str: str, yr_obj: dict, mode: str, t: dict, a
         dt = datetime.date.fromisoformat(entry["date"])
         if dt.day <= 7 and dt.month not in months_placed and row == 0:
             months_placed.add(dt.month)
-            parts.append(f'<text x="{cx:.1f}" y="{start_y - 6}" font-family="{FONT}" font-size="9" font-weight="600" fill="{t["text_muted"]}">{month_names[dt.month - 1]}</text>')
+            parts.append(f'<text x="{cx:.1f}" y="{start_y - 6}" font-family="{FONT}" font-size="9.5" font-weight="600" fill="{t["text_muted"]}">{month_names[dt.month - 1]}</text>')
 
-        parts.append(f'<rect x="{cx:.1f}" y="{cy:.1f}" width="{cell}" height="{cell}" rx="2.2" fill="{col_hex}"/>')
+        parts.append(f'<rect x="{cx:.1f}" y="{cy:.1f}" width="{cell}" height="{cell}" rx="2.6" fill="{col_hex}"/>')
 
-    lx = 602
-    ly = 205
-    parts.append(f'<text x="{lx - 6}" y="{ly + 8}" text-anchor="end" font-family="{FONT}" font-size="9" fill="{t["text_muted"]}">Less</text>')
+    lx = 740
+    ly = 226
+    parts.append(f'<text x="{lx - 6}" y="{ly + 9}" text-anchor="end" font-family="{FONT}" font-size="9.5" fill="{t["text_muted"]}">Less</text>')
     for lvl_i in range(5):
-        parts.append(f'<rect x="{lx + lvl_i * 13}" y="{ly}" width="9.5" height="9.5" rx="2" fill="{palette[lvl_i]}"/>')
-    parts.append(f'<text x="{lx + 68}" y="{ly + 8}" font-family="{FONT}" font-size="9" fill="{t["text_muted"]}">More</text>')
+        parts.append(f'<rect x="{lx + lvl_i * 15}" y="{ly}" width="11" height="11" rx="2.4" fill="{palette[lvl_i]}"/>')
+    parts.append(f'<text x="{lx + 78}" y="{ly + 9}" font-family="{FONT}" font-size="9.5" fill="{t["text_muted"]}">More</text>')
 
-    parts.append(f'<text x="26" y="246" font-family="{FONT}" font-size="11" font-weight="700" fill="{t["text_primary"]}">MONTHLY CONTRIBUTIONS ({year_str})</text>')
+    parts.append(f'<text x="26" y="268" font-family="{FONT}" font-size="11.5" font-weight="700" fill="{t["text_primary"]}">MONTHLY CONTRIBUTIONS ({year_str})</text>')
     max_m = max(monthly.values()) if monthly else 1
-    max_bar_h = 42.0
-    base_y = 304.0
+    max_bar_h = 44.0
+    base_y = 328.0
     for m_idx in range(12):
         m_key = f"{m_idx + 1:02d}"
         cnt = monthly.get(m_key, 0)
-        bx = 34 + m_idx * 58
+        bx = 34 + m_idx * 70
         bh = max(4.0, (cnt / max_m) * max_bar_h) if cnt > 0 else 4.0
         by = base_y - bh
         bcol = accent if cnt > 0 else t["cell_empty"]
-        parts.append(f'<rect x="{bx}" y="{by:.1f}" width="32" height="{bh:.1f}" rx="4" fill="{bcol}"/>')
+        parts.append(f'<rect x="{bx}" y="{by:.1f}" width="40" height="{bh:.1f}" rx="5" fill="{bcol}"/>')
         if cnt > 0:
-            parts.append(f'<text x="{bx + 16}" y="{by - 4:.1f}" text-anchor="middle" font-family="{MONO}" font-size="9.5" font-weight="700" fill="{accent}">{cnt}</text>')
-        parts.append(f'<text x="{bx + 16}" y="{base_y + 14}" text-anchor="middle" font-family="{FONT}" font-size="9.5" font-weight="600" fill="{t["text_muted"]}">{month_names[m_idx]}</text>')
+            parts.append(f'<text x="{bx + 20}" y="{by - 4:.1f}" text-anchor="middle" font-family="{MONO}" font-size="10" font-weight="700" fill="{accent}">{cnt}</text>')
+        parts.append(f'<text x="{bx + 20}" y="{base_y + 15}" text-anchor="middle" font-family="{FONT}" font-size="10" font-weight="600" fill="{t["text_muted"]}">{month_names[m_idx]}</text>')
 
     return "\n  ".join(parts)
 
@@ -407,24 +407,16 @@ def generate_year_svgs(summaries: list[dict], latest_year: str) -> None:
   <rect x="22" y="84" width="{bar_w}" height="8" rx="4" fill="{color}"/>
 
   <text x="22" y="114" font-family="{FONT}" font-size="11.5" font-weight="600" fill="{t['text_secondary']}">{xml_escape(y['note'])}</text>
-  <text x="264" y="114" text-anchor="end" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{color}">GitHub -&gt;</text>
+  <text x="264" y="114" text-anchor="end" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{color}">{y['active_days']}d active</text>
 </svg>'''
             save_svg(f"year-{y['year']}-{mode}.svg", card)
 
-            # 2. Pill Button
-            is_active = y["year"] == latest_year
-            if is_active:
-                fill_bg = "#2563EB" if mode == "light" else "#1D6FF2"
-                stroke_c = "#60A5FA"
-                txt_main = "#FFFFFF"
-                txt_sub = "#DBEAFE"
-                dot_c = "#34D399"
-            else:
-                fill_bg = f"url(#ypGlass_{y['year']}_{mode})"
-                stroke_c = t["rim_end"]
-                txt_main = t["text_primary"]
-                txt_sub = t["text_muted"]
-                dot_c = color
+            # 2. Uniform Glassmorphic Pill Button (avoids misleading permanent "selected" highlight on GitHub README)
+            fill_bg = f"url(#ypGlass_{y['year']}_{mode})"
+            stroke_c = color if y["year"] == latest_year else t["rim_end"]
+            txt_main = t["text_primary"]
+            txt_sub = t["text_muted"]
+            dot_c = color
 
             pill = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 40" width="184" height="40" fill="none">
   <defs>
@@ -440,26 +432,26 @@ def generate_year_svgs(summaries: list[dict], latest_year: str) -> None:
 </svg>'''
             save_svg(f"pill-year-{y['year']}-{mode}.svg", pill)
 
-            # 3. Full Yearly Graph + Monthly Breakdown SVG
+            # 3. Full Yearly Graph + Monthly Breakdown SVG (900x396 full-width)
             bar_x = 26
             lang_rects = []
             lang_legend = []
-            total_w = 708
+            total_w = 848
             for l_idx, (lname, lpct, lcol) in enumerate(y["langs"]):
                 seg_w = (total_w * lpct) / 100.0
-                lang_rects.append(f'<rect x="{bar_x:.1f}" y="328" width="{seg_w:.1f}" height="7" fill="{lcol}"/>')
+                lang_rects.append(f'<rect x="{bar_x:.1f}" y="354" width="{seg_w:.1f}" height="8" fill="{lcol}"/>')
                 bar_x += seg_w
-                lx = 26 + l_idx * 165
+                lx = 26 + l_idx * 180
                 lang_legend.append(
-                    f'<circle cx="{lx + 5}" cy="348" r="4" fill="{lcol}"/>'
-                    f'<text x="{lx + 14}" y="352" font-family="{FONT}" font-size="10.5" font-weight="600" fill="{t["text_secondary"]}">{xml_escape(lname)} ({lpct}%)</text>'
+                    f'<circle cx="{lx + 5}" cy="376" r="4.5" fill="{lcol}"/>'
+                    f'<text x="{lx + 15}" y="380" font-family="{FONT}" font-size="11" font-weight="600" fill="{t["text_secondary"]}">{xml_escape(lname)} ({lpct}%)</text>'
                 )
 
             heatmap_and_monthly = build_heatmap_and_monthly(y["year"], y["contrib"], mode, t, color)
-            detail = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 368" width="760" height="368" fill="none">
+            detail = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 396" width="900" height="396" fill="none">
   <defs>
     <filter id="ydBlur_{y['year']}_{mode}" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="40"/>
+      <feGaussianBlur stdDeviation="44"/>
     </filter>
     <linearGradient id="ydGlass_{y['year']}_{mode}" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{t['glass_top']}" stop-opacity="{t['glass_top_op']}"/>
@@ -470,30 +462,30 @@ def generate_year_svgs(summaries: list[dict], latest_year: str) -> None:
       <stop offset="100%" stop-color="{t['rim_end']}" stop-opacity="{t['rim_end_op']}"/>
     </linearGradient>
     <clipPath id="ydClip_{y['year']}_{mode}">
-      <rect x="4" y="4" width="752" height="360" rx="20"/>
+      <rect x="4" y="4" width="892" height="388" rx="22"/>
     </clipPath>
     <clipPath id="barClip_{y['year']}_{mode}">
-      <rect x="26" y="328" width="708" height="7" rx="3.5"/>
+      <rect x="26" y="354" width="848" height="8" rx="4"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#ydClip_{y['year']}_{mode})">
-    <rect x="4" y="4" width="752" height="360" rx="20" fill="{t['canvas_bg']}"/>
+    <rect x="4" y="4" width="892" height="388" rx="22" fill="{t['canvas_bg']}"/>
     <g filter="url(#ydBlur_{y['year']}_{mode})">
-      <circle cx="140" cy="40" r="100" fill="{color}" fill-opacity="0.32"/>
-      <circle cx="640" cy="300" r="105" fill="{t['orb3']}" fill-opacity="0.28"/>
+      <circle cx="150" cy="40" r="110" fill="{color}" fill-opacity="0.32"/>
+      <circle cx="770" cy="330" r="115" fill="{t['orb3']}" fill-opacity="0.28"/>
     </g>
-    <rect x="8" y="8" width="744" height="352" rx="18" fill="url(#ydGlass_{y['year']}_{mode})" stroke="url(#ydRim_{y['year']}_{mode})" stroke-width="1.2"/>
+    <rect x="8" y="8" width="884" height="380" rx="18" fill="url(#ydGlass_{y['year']}_{mode})" stroke="url(#ydRim_{y['year']}_{mode})" stroke-width="1.2"/>
   </g>
 
-  <text x="26" y="34" font-family="{FONT}" font-size="14" font-weight="800" fill="{color}">{y['year']} YEARLY GRAPH &amp; MONTHLY ACTIVITY • {y['count']} CONTRIBUTIONS</text>
-  <rect x="614" y="18" width="122" height="22" rx="11" fill="{color}" fill-opacity="0.16" stroke="{color}" stroke-opacity="0.45" stroke-width="0.9"/>
-  <text x="675" y="32.5" text-anchor="middle" font-family="{MONO}" font-size="10" font-weight="700" fill="{color}">{y['active_days']} ACTIVE DAYS</text>
+  <text x="26" y="36" font-family="{FONT}" font-size="14.5" font-weight="800" fill="{color}">{y['year']} YEARLY GRAPH &amp; MONTHLY ACTIVITY • {y['count']} CONTRIBUTIONS</text>
+  <rect x="742" y="19" width="132" height="24" rx="12" fill="{color}" fill-opacity="0.16" stroke="{color}" stroke-opacity="0.45" stroke-width="0.9"/>
+  <text x="808" y="34.5" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{color}">{y['active_days']} ACTIVE DAYS</text>
 
-  <text x="26" y="58" font-family="{FONT}" font-size="11.5" font-weight="600" fill="{t['text_primary']}">Highlight: <tspan font-weight="400" fill="{t['text_secondary']}">{xml_escape(y['highlight'])}</tspan></text>
-  <text x="26" y="78" font-family="{FONT}" font-size="11.5" font-weight="600" fill="{t['text_primary']}">Active Repos: <tspan font-weight="400" fill="{t['text_secondary']}">{xml_escape(y['repos'])}</tspan></text>
+  <text x="26" y="60" font-family="{FONT}" font-size="12" font-weight="600" fill="{t['text_primary']}">Highlight: <tspan font-weight="400" fill="{t['text_secondary']}">{xml_escape(y['highlight'])}</tspan></text>
+  <text x="26" y="80" font-family="{FONT}" font-size="12" font-weight="600" fill="{t['text_primary']}">Active Repos: <tspan font-weight="400" fill="{t['text_secondary']}">{xml_escape(y['repos'])}</tspan></text>
 
-  <rect x="18" y="92" width="724" height="130" rx="12" fill="url(#ydGlass_{y['year']}_{mode})" stroke="{t['divider']}" stroke-opacity="{t['divider_op']}" stroke-width="1"/>
+  <rect x="18" y="94" width="864" height="150" rx="14" fill="url(#ydGlass_{y['year']}_{mode})" stroke="{t['divider']}" stroke-opacity="{t['divider_op']}" stroke-width="1"/>
   {heatmap_and_monthly}
 
   <g clip-path="url(#barClip_{y['year']}_{mode})">
@@ -508,84 +500,62 @@ def render_year_details_html(y: dict, is_open: bool = False) -> str:
     open_attr = " open" if is_open else ""
     yr = y["year"]
     tag = xml_escape(y["tag"].title())
-    milestones = "\n          ".join(y["milestones"])
-    return f'''      <details{open_attr}>
-        <summary><b>📅 {yr} — Graph &amp; What I Built ({y['count']} Contributions • {tag})</b></summary>
-        <br/>
-        <a href="https://github.com/{USERNAME}?tab=overview&from={yr}-01-01&to={yr}-12-31" target="_blank" rel="noreferrer">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/year-detail-{yr}-dark.svg">
-            <source media="(prefers-color-scheme: light)" srcset="./assets/year-detail-{yr}-light.svg">
-            <img alt="{yr} Yearly Graph &amp; Monthly Activity" src="./assets/year-detail-{yr}-dark.svg" width="100%">
-          </picture>
-        </a>
-        <ul>
-          {milestones}
-        </ul>
-      </details>'''
-
-
-def render_year_pill_html(y: dict) -> str:
-    yr = y["year"]
-    return f'''      <a href="https://github.com/{USERNAME}?tab=overview&from={yr}-01-01&to={yr}-12-31" target="_blank" rel="noreferrer">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-year-{yr}-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/pill-year-{yr}-light.svg">
-          <img alt="{yr} GitHub Graph" src="./assets/pill-year-{yr}-dark.svg" width="100%">
-        </picture>
-      </a>'''
+    milestones = "\n    ".join(y["milestones"])
+    return f'''<details{open_attr}>
+  <summary>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-year-{yr}-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/pill-year-{yr}-light.svg">
+      <img alt="{yr}" src="./assets/pill-year-{yr}-dark.svg" height="32" align="absmiddle">
+    </picture>
+    &nbsp; <b>{yr} — Graph, Monthly Bars &amp; What I Built ({y['count']} Contributions • {tag})</b>
+  </summary>
+  <br/>
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/year-detail-{yr}-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/year-detail-{yr}-light.svg">
+      <img alt="{yr} Yearly Graph &amp; Monthly Activity" src="./assets/year-detail-{yr}-dark.svg" width="100%">
+    </picture>
+  </div>
+  <ul>
+    {milestones}
+  </ul>
+</details>'''
 
 
 def build_auto_section(summaries_desc: list[dict], repo_count: int) -> str:
     """
     summaries_desc: sorted newest-first (e.g. [2027, 2026, 2025, 2024]).
-    Shows at most 3 recent years directly; older years collapse into an expandable list.
+    Shows at most 3 recent years directly; older years collapse into an expandable archive list.
+    All year selectors open inline via <details> with zero page reload.
     """
     recent_3 = summaries_desc[:3]
     older = summaries_desc[3:]
 
-    # Top 3 summary cards (oldest-to-newest among the 3 recent years for left-to-right growth feel)
     top_cards = []
     for y in reversed(recent_3):
         yr = y["year"]
         top_cards.append(
-            f'''    <a href="https://github.com/{USERNAME}?tab=overview&from={yr}-01-01&to={yr}-12-31" target="_blank" rel="noreferrer">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/year-{yr}-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="./assets/year-{yr}-light.svg">
-        <img alt="{yr} GitHub Contributions — {y['count']}" src="./assets/year-{yr}-dark.svg" width="31%">
-      </picture>
-    </a>'''
+            f'''    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/year-{yr}-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/year-{yr}-light.svg">
+      <img alt="{yr} GitHub Contributions — {y['count']}" src="./assets/year-{yr}-dark.svg" width="31%">
+    </picture>'''
         )
     cards_row = "\n    &nbsp;\n".join(top_cards)
 
-    # Left column: top 3 recent years + optional "Older Years" dropdown
-    left_blocks = [render_year_details_html(y, is_open=(i == 0)) for i, y in enumerate(recent_3)]
+    year_blocks = [render_year_details_html(y, is_open=(i == 0)) for i, y in enumerate(recent_3)]
     if older:
         older_labels = ", ".join(y["year"] for y in older)
         older_inner = "\n".join(render_year_details_html(y, is_open=False) for y in older)
-        left_blocks.append(
-            f'''      <details>
-        <summary><b>📂 Older Years Archive ({older_labels}) — Click to expand</b></summary>
-        <br/>
+        year_blocks.append(
+            f'''<details>
+  <summary><b>📂 Older Years Archive ({older_labels}) — Click to view older years</b></summary>
+  <br/>
 {older_inner}
-      </details>'''
+</details>'''
         )
-
-    # Right column: top 3 recent year pills + optional "More Years" pill dropdown
-    right_pills = "\n      <br/><br/>\n".join(render_year_pill_html(y) for y in recent_3)
-    if older:
-        older_labels = ", ".join(y["year"] for y in older)
-        older_pills = "\n        <br/><br/>\n".join(render_year_pill_html(y) for y in older)
-        right_older_html = f'''
-      <br/><br/>
-      <details>
-        <summary><b>📁 More Years ({older_labels})</b></summary>
-        <br/>
-{older_pills}
-      </details>'''
-    else:
-        right_older_html = ""
 
     total_all = sum(y["count"] for y in summaries_desc)
     first_yr = summaries_desc[-1]["year"]
@@ -597,28 +567,19 @@ def build_auto_section(summaries_desc: list[dict], repo_count: int) -> str:
   </p>
 </div>
 
-<!-- Yearly Graph & Exact Activity Dates (Left) + GitHub-Style Year Selector Pills (Right, Max 3 Direct + Archive List) -->
-<table width="100%">
-  <tr>
-    <td width="76%" valign="top">
-      <p align="right">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/hint-analytics-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/hint-analytics-light.svg">
-          <img alt="Hint: Click any year below for graph and dates" src="./assets/hint-analytics-dark.svg" width="360">
-        </picture>
-      </p>
-{chr(10).join(left_blocks)}
-    </td>
-    <td width="24%" valign="top" align="center">
-      <b>🗓️ Select Year</b>
-      <br/><br/>
-{right_pills}{right_older_html}
-      <br/><br/>
-      <sub>Total tracked ({first_yr}–{last_yr}): <b>{total_all} contributions</b> across <b>{repo_count} repos</b>.</sub>
-    </td>
-  </tr>
-</table>
+<p align="right">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hint-analytics-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hint-analytics-light.svg">
+    <img alt="Hint: Click any year below for graph and dates" src="./assets/hint-analytics-dark.svg" width="360">
+  </picture>
+</p>
+
+{chr(10).join(year_blocks)}
+
+<p align="right">
+  <sub>Total tracked ({first_yr}–{last_yr}): <b>{total_all} contributions</b> across <b>{repo_count} repos</b>.</sub>
+</p>
 {END_MARKER}'''
 
 

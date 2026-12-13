@@ -197,128 +197,113 @@
 
 <!-- AUTO-ANALYTICS:START -->
   <p align="center">
-    <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2024-01-01&to=2024-12-31" target="_blank" rel="noreferrer">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/year-2024-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="./assets/year-2024-light.svg">
-        <img alt="2024 GitHub Contributions — 22" src="./assets/year-2024-dark.svg" width="31%">
-      </picture>
-    </a>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/year-2024-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/year-2024-light.svg">
+      <img alt="2024 GitHub Contributions — 22" src="./assets/year-2024-dark.svg" width="31%">
+    </picture>
     &nbsp;
-    <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2025-01-01&to=2025-12-31" target="_blank" rel="noreferrer">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/year-2025-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="./assets/year-2025-light.svg">
-        <img alt="2025 GitHub Contributions — 72" src="./assets/year-2025-dark.svg" width="31%">
-      </picture>
-    </a>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/year-2025-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/year-2025-light.svg">
+      <img alt="2025 GitHub Contributions — 72" src="./assets/year-2025-dark.svg" width="31%">
+    </picture>
     &nbsp;
-    <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2026-01-01&to=2026-12-31" target="_blank" rel="noreferrer">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/year-2026-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="./assets/year-2026-light.svg">
-        <img alt="2026 GitHub Contributions — 26" src="./assets/year-2026-dark.svg" width="31%">
-      </picture>
-    </a>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/year-2026-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/year-2026-light.svg">
+      <img alt="2026 GitHub Contributions — 27" src="./assets/year-2026-dark.svg" width="31%">
+    </picture>
   </p>
 </div>
 
-<!-- Yearly Graph & Exact Activity Dates (Left) + GitHub-Style Year Selector Pills (Right, Max 3 Direct + Archive List) -->
-<table width="100%">
-  <tr>
-    <td width="76%" valign="top">
-      <p align="right">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/hint-analytics-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/hint-analytics-light.svg">
-          <img alt="Hint: Click any year below for graph and dates" src="./assets/hint-analytics-dark.svg" width="360">
-        </picture>
-      </p>
-      <details open>
-        <summary><b>📅 2026 — Graph &amp; What I Built (26 Contributions • Active)</b></summary>
-        <br/>
-        <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2026-01-01&to=2026-12-31" target="_blank" rel="noreferrer">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/year-detail-2026-dark.svg">
-            <source media="(prefers-color-scheme: light)" srcset="./assets/year-detail-2026-light.svg">
-            <img alt="2026 Yearly Graph &amp; Monthly Activity" src="./assets/year-detail-2026-dark.svg" width="100%">
-          </picture>
-        </a>
-        <ul>
-          <li><b>2026-01-08:</b> Created <code>INNER_INK-E-DIARY-PERSONAL-</code> (JavaScript)</li>
-          <li><b>2026-06-01:</b> Created <code>TeamAurevia6/Aurevia</code> (JavaScript)</li>
-          <li><b>2026-12-11:</b> Created <code>Ecommerce-Performance-Dashboard</code> (Excel Data)</li>
-          <li><b>2026-09-16:</b> Updated <code>3D_Portfolio</code> (TypeScript)</li>
-        </ul>
-      </details>
-      <details>
-        <summary><b>📅 2025 — Graph &amp; What I Built (72 Contributions • Peak Year)</b></summary>
-        <br/>
-        <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2025-01-01&to=2025-12-31" target="_blank" rel="noreferrer">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/year-detail-2025-dark.svg">
-            <source media="(prefers-color-scheme: light)" srcset="./assets/year-detail-2025-light.svg">
-            <img alt="2025 Yearly Graph &amp; Monthly Activity" src="./assets/year-detail-2025-dark.svg" width="100%">
-          </picture>
-        </a>
-        <ul>
-          <li><b>2025-01-28:</b> Created <code>TO-DO-LIST</code> (JavaScript)</li>
-          <li><b>2025-01-28:</b> Created <code>TIC-TAC-TOE</code> (JavaScript)</li>
-          <li><b>2025-01-28:</b> Created <code>STOP_WATCH</code> (JavaScript)</li>
-          <li><b>2025-02-01:</b> Created <code>quiz-app-main</code> (JavaScript)</li>
-          <li><b>2025-02-10:</b> Created <code>Eduverse-main</code> (HTML)</li>
-          <li><b>2025-04-12:</b> Created <code>Theatre_ticket_booking</code> (JavaScript)</li>
-        </ul>
-      </details>
-      <details>
-        <summary><b>📅 2024 — Graph &amp; What I Built (22 Contributions • Foundation)</b></summary>
-        <br/>
-        <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2024-01-01&to=2024-12-31" target="_blank" rel="noreferrer">
-          <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="./assets/year-detail-2024-dark.svg">
-            <source media="(prefers-color-scheme: light)" srcset="./assets/year-detail-2024-light.svg">
-            <img alt="2024 Yearly Graph &amp; Monthly Activity" src="./assets/year-detail-2024-dark.svg" width="100%">
-          </picture>
-        </a>
-        <ul>
-          <li><b>2024-08-01:</b> Created <code>IBM-CLOUD</code> (GitHub)</li>
-          <li><b>2024-12-12:</b> Created <code>Registration_Form</code> (CSS)</li>
-          <li><b>2024-12-15:</b> Created <code>Itsme-Debapriya</code> (GitHub)</li>
-          <li><b>2024-12-25:</b> Created <code>Responsive_Landing_Page</code> (HTML)</li>
-        </ul>
-      </details>
-    </td>
-    <td width="24%" valign="top" align="center">
-      <b>🗓️ Select Year</b>
-      <br/><br/>
-      <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2026-01-01&to=2026-12-31" target="_blank" rel="noreferrer">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-year-2026-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/pill-year-2026-light.svg">
-          <img alt="2026 GitHub Graph" src="./assets/pill-year-2026-dark.svg" width="100%">
-        </picture>
-      </a>
-      <br/><br/>
-      <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2025-01-01&to=2025-12-31" target="_blank" rel="noreferrer">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-year-2025-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/pill-year-2025-light.svg">
-          <img alt="2025 GitHub Graph" src="./assets/pill-year-2025-dark.svg" width="100%">
-        </picture>
-      </a>
-      <br/><br/>
-      <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2024-01-01&to=2024-12-31" target="_blank" rel="noreferrer">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-year-2024-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="./assets/pill-year-2024-light.svg">
-          <img alt="2024 GitHub Graph" src="./assets/pill-year-2024-dark.svg" width="100%">
-        </picture>
-      </a>
-      <br/><br/>
-      <sub>Total tracked (2024–2026): <b>120 contributions</b> across <b>19 repos</b>.</sub>
-    </td>
-  </tr>
-</table>
+<p align="right">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hint-analytics-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hint-analytics-light.svg">
+    <img alt="Hint: Click any year below for graph and dates" src="./assets/hint-analytics-dark.svg" width="360">
+  </picture>
+</p>
+
+<details open>
+  <summary>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-year-2026-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/pill-year-2026-light.svg">
+      <img alt="2026" src="./assets/pill-year-2026-dark.svg" height="32" align="absmiddle">
+    </picture>
+    &nbsp; <b>2026 — Graph, Monthly Bars &amp; What I Built (27 Contributions • Active)</b>
+  </summary>
+  <br/>
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/year-detail-2026-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/year-detail-2026-light.svg">
+      <img alt="2026 Yearly Graph &amp; Monthly Activity" src="./assets/year-detail-2026-dark.svg" width="100%">
+    </picture>
+  </div>
+  <ul>
+    <li><b>2026-01-08:</b> Created <code>INNER_INK-E-DIARY-PERSONAL-</code> (JavaScript)</li>
+    <li><b>2026-06-01:</b> Created <code>TeamAurevia6/Aurevia</code> (JavaScript)</li>
+    <li><b>2026-12-11:</b> Created <code>Ecommerce-Performance-Dashboard</code> (Excel Data)</li>
+    <li><b>2026-09-16:</b> Updated <code>3D_Portfolio</code> (TypeScript)</li>
+    <li><b>2026-12-13:</b> Updated <code>Itsme-Debapriya</code> (Python)</li>
+  </ul>
+</details>
+<details>
+  <summary>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-year-2025-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/pill-year-2025-light.svg">
+      <img alt="2025" src="./assets/pill-year-2025-dark.svg" height="32" align="absmiddle">
+    </picture>
+    &nbsp; <b>2025 — Graph, Monthly Bars &amp; What I Built (72 Contributions • Peak Year)</b>
+  </summary>
+  <br/>
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/year-detail-2025-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/year-detail-2025-light.svg">
+      <img alt="2025 Yearly Graph &amp; Monthly Activity" src="./assets/year-detail-2025-dark.svg" width="100%">
+    </picture>
+  </div>
+  <ul>
+    <li><b>2025-01-28:</b> Created <code>TO-DO-LIST</code> (JavaScript)</li>
+    <li><b>2025-01-28:</b> Created <code>TIC-TAC-TOE</code> (JavaScript)</li>
+    <li><b>2025-01-28:</b> Created <code>STOP_WATCH</code> (JavaScript)</li>
+    <li><b>2025-02-01:</b> Created <code>quiz-app-main</code> (JavaScript)</li>
+    <li><b>2025-02-10:</b> Created <code>Eduverse-main</code> (HTML)</li>
+    <li><b>2025-04-12:</b> Created <code>Theatre_ticket_booking</code> (JavaScript)</li>
+  </ul>
+</details>
+<details>
+  <summary>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-year-2024-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/pill-year-2024-light.svg">
+      <img alt="2024" src="./assets/pill-year-2024-dark.svg" height="32" align="absmiddle">
+    </picture>
+    &nbsp; <b>2024 — Graph, Monthly Bars &amp; What I Built (22 Contributions • Foundation)</b>
+  </summary>
+  <br/>
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/year-detail-2024-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/year-detail-2024-light.svg">
+      <img alt="2024 Yearly Graph &amp; Monthly Activity" src="./assets/year-detail-2024-dark.svg" width="100%">
+    </picture>
+  </div>
+  <ul>
+    <li><b>2024-08-01:</b> Created <code>IBM-CLOUD</code> (GitHub)</li>
+    <li><b>2024-12-12:</b> Created <code>Registration_Form</code> (CSS)</li>
+    <li><b>2024-12-15:</b> Created <code>Itsme-Debapriya</code> (Python)</li>
+    <li><b>2024-12-25:</b> Created <code>Responsive_Landing_Page</code> (HTML)</li>
+  </ul>
+</details>
+
+<p align="right">
+  <sub>Total tracked (2024–2026): <b>121 contributions</b> across <b>19 repos</b>.</sub>
+</p>
 <!-- AUTO-ANALYTICS:END -->
 
 <br/>
