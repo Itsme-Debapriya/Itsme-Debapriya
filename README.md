@@ -218,13 +218,7 @@
 </div>
 
 <div align="center">
-  <a href="https://itsme-debapriya.github.io/Itsme-Debapriya/" target="_blank" rel="noreferrer">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/live-dashboard-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/live-dashboard-light.svg">
-      <img alt="Open Live Interactive Analytics Dashboard" src="./assets/live-dashboard-dark.svg" width="100%">
-    </picture>
-  </a>
+  <a href="https://itsme-debapriya.github.io/Itsme-Debapriya/?theme=dark"><img alt="Open Live Interactive Analytics Dashboard" src="./assets/live-dashboard-dark.svg#gh-dark-mode-only" width="100%"></a><a href="https://itsme-debapriya.github.io/Itsme-Debapriya/?theme=light"><img alt="Open Live Interactive Analytics Dashboard" src="./assets/live-dashboard-light.svg#gh-light-mode-only" width="100%"></a>
 </div>
 
 <p align="right">

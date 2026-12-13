@@ -7,10 +7,11 @@
   <title>Debapriya Dey — Live Interactive GitHub Analytics</title>
   <script>
     try { localStorage.removeItem("analytics-theme"); } catch (e) {}
-    document.documentElement.setAttribute(
-      "data-theme",
-      window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"
-    );
+    const paramTheme = new URLSearchParams(window.location.search).get("theme");
+    const initialTheme = (paramTheme === "light" || paramTheme === "dark")
+      ? paramTheme
+      : (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+    document.documentElement.setAttribute("data-theme", initialTheme);
   </script>
   <style>
     :root {
@@ -65,7 +66,32 @@
       }
     }
 
-    [data-theme="light"] {
+    :root[data-theme="dark"] {
+      --bg: #070b14;
+      --text: #f8fafc;
+      --text-soft: #cbd5e1;
+      --text-muted: #94a3b8;
+      --glass-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03));
+      --tile-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.04));
+      --border: rgba(255, 255, 255, 0.16);
+      --border-soft: rgba(255, 255, 255, 0.09);
+      --shadow: 0 20px 50px rgba(2, 6, 23, 0.55);
+      --blue: #60a5fa;
+      --blue-solid: #2563eb;
+      --pink: #f472b6;
+      --purple: #a78bfa;
+      --green: #34d399;
+      --cyan: #22d3ee;
+      --cell-0: rgba(148, 163, 184, 0.14);
+      --cell-1: #1e3a8a;
+      --cell-2: #2563eb;
+      --cell-3: #3b82f6;
+      --cell-4: #60a5fa;
+      --heatmap-bg: rgba(15, 23, 42, 0.16);
+      --tooltip-bg: rgba(15, 23, 42, 0.92);
+    }
+
+    :root[data-theme="light"] {
       --bg: #dde3ec;
       --text: #1e293b;
       --text-soft: #334155;
@@ -119,7 +145,8 @@
     @media (prefers-color-scheme: light) {
       .orb { opacity: 0.22; }
     }
-    [data-theme="light"] .orb { opacity: 0.22; }
+    :root[data-theme="dark"] .orb { opacity: 0.35; }
+    :root[data-theme="light"] .orb { opacity: 0.22; }
     .orb-1 { width: 420px; height: 420px; background: #3b82f6; top: -110px; left: -90px; }
     .orb-2 { width: 460px; height: 460px; background: #ec4899; bottom: -140px; right: -100px; animation-delay: -5s; }
     .orb-3 { width: 340px; height: 340px; background: #8b5cf6; top: 38%; left: 45%; animation-delay: -9s; }
@@ -641,13 +668,18 @@
     const EXTRA_REPOS = ["TeamAurevia6/Aurevia"];
     const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-    // Live sync with system/browser color scheme
+    // Live sync with URL theme param (from GitHub) or system/browser color scheme
     const lightMedia = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)");
+    const urlTheme = new URLSearchParams(window.location.search).get("theme");
     const syncSystemTheme = (matches) => {
       document.documentElement.setAttribute("data-theme", matches ? "light" : "dark");
     };
-    if (lightMedia) {
+    if (urlTheme === "light" || urlTheme === "dark") {
+      document.documentElement.setAttribute("data-theme", urlTheme);
+    } else if (lightMedia) {
       syncSystemTheme(lightMedia.matches);
+    }
+    if (lightMedia) {
       if (lightMedia.addEventListener) {
         lightMedia.addEventListener("change", (e) => syncSystemTheme(e.matches));
       } else if (lightMedia.addListener) {
