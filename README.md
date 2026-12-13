@@ -212,9 +212,19 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/year-2026-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/year-2026-light.svg">
-      <img alt="2026 GitHub Contributions — 27" src="./assets/year-2026-dark.svg" width="31%">
+      <img alt="2026 GitHub Contributions — 29" src="./assets/year-2026-dark.svg" width="31%">
     </picture>
   </p>
+</div>
+
+<div align="center">
+  <a href="https://itsme-debapriya.github.io/Itsme-Debapriya/" target="_blank" rel="noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/live-dashboard-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/live-dashboard-light.svg">
+      <img alt="Open Live Interactive Analytics Dashboard" src="./assets/live-dashboard-dark.svg" width="100%">
+    </picture>
+  </a>
 </div>
 
 <p align="right">
@@ -232,7 +242,7 @@
       <source media="(prefers-color-scheme: light)" srcset="./assets/pill-year-2026-light.svg">
       <img alt="2026" src="./assets/pill-year-2026-dark.svg" height="32" align="absmiddle">
     </picture>
-    &nbsp; <b>2026 — Graph, Monthly Bars &amp; What I Built (27 Contributions • Active)</b>
+    &nbsp; <b>2026 — Graph, Monthly Bars &amp; What I Built (29 Contributions • Active)</b>
   </summary>
   <br/>
   <div align="center">
@@ -249,6 +259,10 @@
     <li><b>2026-09-16:</b> Updated <code>3D_Portfolio</code> (TypeScript)</li>
     <li><b>2026-12-13:</b> Updated <code>Itsme-Debapriya</code> (Python)</li>
   </ul>
+  <details>
+    <summary><b>🗓️ Exact Dates with Contributions in 2026 (16 active days)</b></summary>
+    <p><code>2026-01-08</code> (<b>3</b>) &nbsp;•&nbsp; <code>2026-06-04</code> (<b>3</b>) &nbsp;•&nbsp; <code>2026-06-07</code> (<b>2</b>) &nbsp;•&nbsp; <code>2026-06-11</code> (<b>1</b>) &nbsp;•&nbsp; <code>2026-06-13</code> (<b>1</b>) &nbsp;•&nbsp; <code>2026-06-14</code> (<b>1</b>) &nbsp;•&nbsp; <code>2026-06-19</code> (<b>1</b>) &nbsp;•&nbsp; <code>2026-07-09</code> (<b>1</b>) &nbsp;•&nbsp; <code>2026-07-11</code> (<b>1</b>) &nbsp;•&nbsp; <code>2026-07-12</code> (<b>2</b>) &nbsp;•&nbsp; <code>2026-07-20</code> (<b>1</b>) &nbsp;•&nbsp; <code>2026-08-06</code> (<b>2</b>) &nbsp;•&nbsp; <code>2026-08-07</code> (<b>1</b>) &nbsp;•&nbsp; <code>2026-09-16</code> (<b>3</b>) &nbsp;•&nbsp; <code>2026-12-11</code> (<b>2</b>) &nbsp;•&nbsp; <code>2026-12-13</code> (<b>4</b>)</p>
+  </details>
 </details>
 <details>
   <summary>
@@ -275,6 +289,10 @@
     <li><b>2025-02-10:</b> Created <code>Eduverse-main</code> (HTML)</li>
     <li><b>2025-04-12:</b> Created <code>Theatre_ticket_booking</code> (JavaScript)</li>
   </ul>
+  <details>
+    <summary><b>🗓️ Exact Dates with Contributions in 2025 (25 active days)</b></summary>
+    <p><code>2025-01-28</code> (<b>10</b>) &nbsp;•&nbsp; <code>2025-02-01</code> (<b>5</b>) &nbsp;•&nbsp; <code>2025-02-10</code> (<b>4</b>) &nbsp;•&nbsp; <code>2025-04-12</code> (<b>2</b>) &nbsp;•&nbsp; <code>2025-06-24</code> (<b>6</b>) &nbsp;•&nbsp; <code>2025-06-25</code> (<b>2</b>) &nbsp;•&nbsp; <code>2025-07-09</code> (<b>6</b>) &nbsp;•&nbsp; <code>2025-07-10</code> (<b>1</b>) &nbsp;•&nbsp; <code>2025-10-08</code> (<b>2</b>) &nbsp;•&nbsp; <code>2025-10-10</code> (<b>1</b>) &nbsp;•&nbsp; <code>2025-10-14</code> (<b>2</b>) &nbsp;•&nbsp; <code>2025-10-15</code> (<b>1</b>) &nbsp;•&nbsp; <code>2025-10-16</code> (<b>1</b>) &nbsp;•&nbsp; <code>2025-10-20</code> (<b>1</b>) &nbsp;•&nbsp; <code>2025-10-22</code> (<b>2</b>) &nbsp;•&nbsp; <code>2025-10-24</code> (<b>1</b>) &nbsp;•&nbsp; <code>2025-10-25</code> (<b>2</b>) &nbsp;•&nbsp; <code>2025-10-27</code> (<b>1</b>) &nbsp;•&nbsp; <code>2025-11-08</code> (<b>2</b>) &nbsp;•&nbsp; <code>2025-11-09</code> (<b>1</b>) &nbsp;•&nbsp; <code>2025-11-10</code> (<b>3</b>) &nbsp;•&nbsp; <code>2025-11-11</code> (<b>2</b>) &nbsp;•&nbsp; <code>2025-11-15</code> (<b>1</b>) &nbsp;•&nbsp; <code>2025-11-16</code> (<b>5</b>) &nbsp;•&nbsp; <code>2025-11-17</code> (<b>8</b>)</p>
+  </details>
 </details>
 <details>
   <summary>
@@ -299,10 +317,14 @@
     <li><b>2024-12-15:</b> Created <code>Itsme-Debapriya</code> (Python)</li>
     <li><b>2024-12-25:</b> Created <code>Responsive_Landing_Page</code> (HTML)</li>
   </ul>
+  <details>
+    <summary><b>🗓️ Exact Dates with Contributions in 2024 (7 active days)</b></summary>
+    <p><code>2024-07-30</code> (<b>1</b>) &nbsp;•&nbsp; <code>2024-08-01</code> (<b>7</b>) &nbsp;•&nbsp; <code>2024-10-09</code> (<b>2</b>) &nbsp;•&nbsp; <code>2024-12-12</code> (<b>2</b>) &nbsp;•&nbsp; <code>2024-12-15</code> (<b>2</b>) &nbsp;•&nbsp; <code>2024-12-25</code> (<b>7</b>) &nbsp;•&nbsp; <code>2024-12-26</code> (<b>1</b>)</p>
+  </details>
 </details>
 
 <p align="right">
-  <sub>Total tracked (2024–2026): <b>121 contributions</b> across <b>19 repos</b>.</sub>
+  <sub>Total tracked (2024–2026): <b>123 contributions</b> across <b>19 repos</b>.</sub>
 </p>
 <!-- AUTO-ANALYTICS:END -->
 

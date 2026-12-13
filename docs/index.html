@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Debapriya Dey — Live Interactive GitHub Analytics</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --text: #f8fafc;
+      --text-soft: #cbd5e1;
+      --text-muted: #94a3b8;
+      --glass-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03));
+      --tile-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.04));
+      --border: rgba(255, 255, 255, 0.16);
+      --border-soft: rgba(255, 255, 255, 0.09);
+      --shadow: 0 20px 50px rgba(2, 6, 23, 0.55);
+      --blue: #60a5fa;
+      --blue-solid: #2563eb;
+      --pink: #f472b6;
+      --purple: #a78bfa;
+      --green: #34d399;
+      --cyan: #22d3ee;
+      --cell-0: rgba(148, 163, 184, 0.14);
+      --cell-1: #1e3a8a;
+      --cell-2: #2563eb;
+      --cell-3: #3b82f6;
+      --cell-4: #60a5fa;
+      --tooltip-bg: rgba(15, 23, 42, 0.92);
+    }
+
+    [data-theme="light"] {
+      --bg: #eef2ff;
+      --text: #0f172a;
+      --text-soft: #334155;
+      --text-muted: #64748b;
+      --glass-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.55));
+      --tile-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(248, 250, 252, 0.68));
+      --border: rgba(255, 255, 255, 0.95);
+      --border-soft: rgba(15, 23, 42, 0.1);
+      --shadow: 0 18px 40px rgba(15, 23, 42, 0.1);
+      --blue: #2563eb;
+      --blue-solid: #2563eb;
+      --pink: #db2777;
+      --purple: #7c3aed;
+      --green: #059669;
+      --cyan: #0891b2;
+      --cell-0: rgba(148, 163, 184, 0.24);
+      --cell-1: #bfdbfe;
+      --cell-2: #60a5fa;
+      --cell-3: #2563eb;
+      --cell-4: #1e40af;
+      --tooltip-bg: rgba(15, 23, 42, 0.92);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    .aurora {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(90px);
+      opacity: 0.35;
+      animation: float 14s ease-in-out infinite;
+    }
+    .orb-1 { width: 420px; height: 420px; background: #3b82f6; top: -110px; left: -90px; }
+    .orb-2 { width: 460px; height: 460px; background: #ec4899; bottom: -140px; right: -100px; animation-delay: -5s; }
+    .orb-3 { width: 340px; height: 340px; background: #8b5cf6; top: 38%; left: 45%; animation-delay: -9s; }
+
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(30px, -24px) scale(1.06); }
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 28px 18px 54px;
+    }
+
+    .glass {
+      background: var(--glass-bg);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1.2px solid var(--border);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 20px 24px;
+      margin-bottom: 20px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: clamp(1.35rem, 3vw, 1.9rem);
+      font-weight: 800;
+      background: linear-gradient(90deg, var(--blue), var(--purple), var(--pink));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .brand p {
+      margin: 4px 0 0;
+      font-size: 0.9rem;
+      color: var(--text-soft);
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--tile-bg);
+      color: var(--text);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.16s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn:hover {
+      transform: translateY(-1px);
+      border-color: var(--blue);
+      box-shadow: 0 6px 18px rgba(59, 130, 246, 0.22);
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .stat-card {
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: var(--tile-bg);
+      border: 1px solid var(--border);
+    }
+    .stat-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .stat-value {
+      margin-top: 6px;
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .stat-sub {
+      margin-top: 4px;
+      font-size: 0.82rem;
+      color: var(--text-soft);
+    }
+
+    .main-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 220px;
+      gap: 18px;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .main-grid { grid-template-columns: 1fr; }
+    }
+
+    .panel {
+      padding: 22px;
+    }
+
+    .panel-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .panel-title {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 800;
+    }
+    .hint-pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--tile-bg);
+      border: 1px solid var(--border);
+      color: var(--blue);
+    }
+
+    /* Heatmap */
+    .heatmap-scroll {
+      overflow-x: auto;
+      padding: 14px;
+      border-radius: 16px;
+      background: rgba(15, 23, 42, 0.16);
+      border: 1px solid var(--border-soft);
+    }
+    [data-theme="light"] .heatmap-scroll {
+      background: rgba(255, 255, 255, 0.55);
+    }
+
+    .months-row {
+      display: grid;
+      grid-template-columns: 34px repeat(53, 12px);
+      gap: 2.5px;
+      margin-bottom: 6px;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .cal-grid {
+      display: flex;
+      gap: 2.5px;
+    }
+
+    .day-labels {
+      display: grid;
+      grid-template-rows: repeat(7, 12px);
+      gap: 2.5px;
+      width: 31px;
+      font-size: 10px;
+      color: var(--text-muted);
+      align-items: center;
+    }
+
+    .weeks {
+      display: flex;
+      gap: 2.5px;
+    }
+
+    .week-col {
+      display: grid;
+      grid-template-rows: repeat(7, 12px);
+      gap: 2.5px;
+    }
+
+    .day-cell {
+      width: 12px;
+      height: 12px;
+      border-radius: 2.5px;
+      background: var(--cell-0);
+      cursor: pointer;
+      transition: transform 0.12s ease, outline 0.12s ease;
+      border: none;
+      padding: 0;
+    }
+    .day-cell.level-1 { background: var(--cell-1); }
+    .day-cell.level-2 { background: var(--cell-2); }
+    .day-cell.level-3 { background: var(--cell-3); }
+    .day-cell.level-4 { background: var(--cell-4); }
+    .day-cell.out-of-year { opacity: 0.15; pointer-events: none; }
+    .day-cell:hover { transform: scale(1.28); outline: 2px solid var(--text); z-index: 3; }
+    .day-cell.selected { outline: 2px solid var(--pink); transform: scale(1.25); }
+
+    .cal-legend {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+    .legend-boxes {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .legend-boxes span {
+      display: inline-block;
+      width: 11px;
+      height: 11px;
+      border-radius: 2.5px;
+    }
+
+    /* Monthly Bars */
+    .monthly-wrap {
+      margin-top: 20px;
+    }
+    .monthly-bars {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 8px;
+      align-items: end;
+      height: 112px;
+      padding: 12px 10px 6px;
+      border-radius: 16px;
+      background: var(--tile-bg);
+      border: 1px solid var(--border-soft);
+    }
+    .m-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      height: 100%;
+      cursor: pointer;
+    }
+    .m-count {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--blue);
+      margin-bottom: 4px;
+      min-height: 14px;
+    }
+    .m-bar {
+      width: 100%;
+      max-width: 28px;
+      border-radius: 6px;
+      background: linear-gradient(180deg, var(--blue), var(--purple));
+      transition: height 0.25s ease, opacity 0.2s ease, transform 0.15s ease;
+    }
+    .m-bar.empty { background: var(--cell-0); height: 5px !important; }
+    .m-col:hover .m-bar { transform: scaleY(1.06); }
+    .m-col.active .m-bar { background: linear-gradient(180deg, var(--pink), var(--purple)); }
+    .m-label {
+      margin-top: 6px;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    /* Selected Date Inspector */
+    .inspector {
+      margin-top: 18px;
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: var(--tile-bg);
+      border: 1.2px solid var(--border);
+    }
+    .inspector h3 {
+      margin: 0 0 6px;
+      font-size: 0.98rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.76rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.18);
+      color: var(--blue);
+      font-weight: 700;
+    }
+    .badge.zero {
+      background: rgba(148, 163, 184, 0.18);
+      color: var(--text-muted);
+    }
+    .inspector p {
+      margin: 6px 0;
+      font-size: 0.88rem;
+      color: var(--text-soft);
+    }
+    .repo-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .repo-chip {
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--glass-bg);
+      color: var(--text);
+      text-decoration: none;
+    }
+    .repo-chip:hover { border-color: var(--blue); color: var(--blue); }
+
+    /* Right Year Selector */
+    .year-sidebar {
+      padding: 18px;
+    }
+    .year-sidebar h2 {
+      margin: 0 0 12px;
+      font-size: 0.95rem;
+      font-weight: 800;
+    }
+    .year-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .year-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 13px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--tile-bg);
+      color: var(--text);
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .year-btn span.cnt {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    .year-btn:hover { border-color: var(--blue); transform: translateY(-1px); }
+    .year-btn.active {
+      background: var(--blue-solid);
+      border-color: #60a5fa;
+      color: #ffffff;
+      box-shadow: 0 8px 22px rgba(37, 99, 235, 0.35);
+    }
+    .year-btn.active span.cnt { color: #dbeafe; }
+
+    .older-details {
+      margin-top: 8px;
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 8px 10px;
+      background: var(--tile-bg);
+    }
+    .older-details summary {
+      cursor: pointer;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-soft);
+    }
+    .older-details .year-list { margin-top: 8px; }
+
+    .tooltip {
+      position: fixed;
+      z-index: 99;
+      pointer-events: none;
+      padding: 7px 11px;
+      border-radius: 9px;
+      background: var(--tooltip-bg);
+      color: #f8fafc;
+      font-size: 0.78rem;
+      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+      opacity: 0;
+      transform: translate(-50%, -120%);
+      transition: opacity 0.1s ease;
+      white-space: nowrap;
+    }
+    .tooltip.visible { opacity: 1; }
+  </style>
+</head>
+<body>
+  <div class="aurora">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <div class="container">
+    <header class="glass topbar">
+      <div class="brand">
+        <h1>Debapriya Dey — Live GitHub Analytics</h1>
+        <p>Full Stack Web Developer • Data Analyst • Generative AI</p>
+      </div>
+      <div class="actions">
+        <button class="btn" id="themeToggle" type="button">☀️ Light Mode</button>
+        <a class="btn" href="https://github.com/Itsme-Debapriya" target="_blank" rel="noreferrer">← Back to GitHub Profile</a>
+      </div>
+    </header>
+
+    <section class="summary-grid">
+      <div class="stat-card">
+        <div class="stat-label">Selected Year</div>
+        <div class="stat-value" id="statYear">2026</div>
+        <div class="stat-sub" id="statYearSub">Loading...</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Year Contributions</div>
+        <div class="stat-value" id="statYearContribs">—</div>
+        <div class="stat-sub" id="statActiveDays">— active days</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Peak Month</div>
+        <div class="stat-value" id="statPeakMonth">—</div>
+        <div class="stat-sub" id="statPeakSub">Monthly activity</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">All-Time Tracked</div>
+        <div class="stat-value" id="statAllTime">—</div>
+        <div class="stat-sub" id="statRepoCount">Across repositories</div>
+      </div>
+    </section>
+
+    <main class="main-grid">
+      <section class="glass panel">
+        <div class="panel-head">
+          <h2 class="panel-title" id="graphTitle">2026 Contribution Graph</h2>
+          <span class="hint-pill">Hover or click any box / month bar</span>
+        </div>
+
+        <div class="heatmap-scroll">
+          <div class="months-row" id="monthsRow"></div>
+          <div class="cal-grid">
+            <div class="day-labels">
+              <span></span><span>Mon</span><span></span><span>Wed</span><span></span><span>Fri</span><span></span>
+            </div>
+            <div class="weeks" id="weeksGrid"></div>
+          </div>
+          <div class="cal-legend">
+            <span id="calStatus">Live data synced from GitHub</span>
+            <div class="legend-boxes">
+              Less
+              <span style="background:var(--cell-0)"></span>
+              <span style="background:var(--cell-1)"></span>
+              <span style="background:var(--cell-2)"></span>
+              <span style="background:var(--cell-3)"></span>
+              <span style="background:var(--cell-4)"></span>
+              More
+            </div>
+          </div>
+        </div>
+
+        <div class="monthly-wrap">
+          <div class="panel-head" style="margin-bottom:8px;">
+            <h3 class="panel-title" style="font-size:0.95rem;">Monthly Breakdown (Click a month to filter)</h3>
+            <button class="btn" id="clearMonthBtn" style="padding:4px 10px;font-size:0.75rem;display:none;" type="button">Show All Months</button>
+          </div>
+          <div class="monthly-bars" id="monthlyBars"></div>
+        </div>
+
+        <div class="inspector" id="inspector">
+          <h3>
+            <span id="inspDate">Click any date box in the graph</span>
+            <span class="badge" id="inspBadge">Live Inspector</span>
+          </h3>
+          <p id="inspSummary">Hover over any square to preview contributions, or click a square/month bar to inspect activity and repositories for that period.</p>
+          <div class="repo-chips" id="inspRepos"></div>
+        </div>
+      </section>
+
+      <aside class="glass year-sidebar">
+        <h2>🗓️ Select Year</h2>
+        <div class="year-list" id="primaryYears"></div>
+        <details class="older-details" id="olderWrap" style="display:none;">
+          <summary id="olderSummary">Older Years</summary>
+          <div class="year-list" id="olderYears"></div>
+        </details>
+        <p style="margin:14px 0 0;font-size:0.78rem;color:var(--text-muted);line-height:1.45;">
+          Automatically updates when new years or commits appear on GitHub. Up to 3 recent years show directly; older years archive below.
+        </p>
+      </aside>
+    </main>
+  </div>
+
+  <div class="tooltip" id="tooltip"></div>
+
+  <script>
+    const USERNAME = "Itsme-Debapriya";
+    const EXTRA_REPOS = ["TeamAurevia6/Aurevia"];
+    const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+    // Theme handling (respects system preference + manual toggle)
+    const root = document.documentElement;
+    const themeBtn = document.getElementById("themeToggle");
+    const savedTheme = localStorage.getItem("analytics-theme");
+    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    const applyTheme = (mode) => {
+      root.setAttribute("data-theme", mode);
+      themeBtn.textContent = mode === "dark" ? "☀️ Light Mode" : "🌙 Dark Mode";
+      localStorage.setItem("analytics-theme", mode);
+    };
+    applyTheme(savedTheme || (prefersDark ? "dark" : "light"));
+    themeBtn.addEventListener("click", () => {
+      applyTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark");
+    });
+
+    const state = {
+      byYear: {},
+      years: [],
+      repos: [],
+      selectedYear: null,
+      selectedMonth: null,
+      selectedDate: null
+    };
+
+    const tooltip = document.getElementById("tooltip");
+    const showTip = (e, text) => {
+      tooltip.textContent = text;
+      tooltip.style.left = `${e.clientX}px`;
+      tooltip.style.top = `${e.clientY}px`;
+      tooltip.classList.add("visible");
+    };
+    const hideTip = () => tooltip.classList.remove("visible");
+
+    async function loadLiveData() {
+      const [contribRes, reposRes, aureviaRes] = await Promise.all([
+        fetch(`https://github-contributions-api.jogruber.de/v4/${USERNAME}`),
+        fetch(`https://api.github.com/users/${USERNAME}/repos?per_page=100`),
+        fetch(`https://api.github.com/repos/${EXTRA_REPOS[0]}`).catch(() => null)
+      ]);
+
+      const contribJson = await contribRes.json();
+      let repos = reposRes.ok ? await reposRes.json() : [];
+      if (aureviaRes && aureviaRes.ok) {
+        const extra = await aureviaRes.json();
+        if (!repos.some((r) => r.full_name === extra.full_name)) repos.push(extra);
+      }
+
+      const byYear = {};
+      for (const item of contribJson.contributions || []) {
+        const yr = item.date.slice(0, 4);
+        if (!byYear[yr]) byYear[yr] = { days: {}, total: 0 };
+        byYear[yr].days[item.date] = item;
+        byYear[yr].total += item.count;
+      }
+
+      // Ensure totals match official yearly totals if provided
+      for (const [yr, tot] of Object.entries(contribJson.total || {})) {
+        if (byYear[yr]) byYear[yr].total = tot;
+      }
+
+      state.byYear = byYear;
+      state.years = Object.keys(byYear).sort((a, b) => Number(b) - Number(a));
+      state.repos = repos;
+      state.selectedYear = state.years[0] || String(new Date().getFullYear());
+
+      renderAll();
+    }
+
+    function getYearRepos(yr) {
+      return state.repos.filter(
+        (r) => (r.created_at || "").startsWith(yr) || (r.pushed_at || "").startsWith(yr)
+      );
+    }
+
+    function renderYearSelector() {
+      const primaryEl = document.getElementById("primaryYears");
+      const olderWrap = document.getElementById("olderWrap");
+      const olderEl = document.getElementById("olderYears");
+      const olderSummary = document.getElementById("olderSummary");
+
+      primaryEl.innerHTML = "";
+      olderEl.innerHTML = "";
+
+      const recent = state.years.slice(0, 3);
+      const older = state.years.slice(3);
+
+      const makeBtn = (yr) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "year-btn" + (yr === state.selectedYear ? " active" : "");
+        btn.innerHTML = `<span>${yr}</span><span class="cnt">${state.byYear[yr].total} contribs</span>`;
+        btn.addEventListener("click", () => {
+          state.selectedYear = yr;
+          state.selectedMonth = null;
+          state.selectedDate = null;
+          renderAll();
+        });
+        return btn;
+      };
+
+      recent.forEach((yr) => primaryEl.appendChild(makeBtn(yr)));
+
+      if (older.length > 0) {
+        olderWrap.style.display = "block";
+        olderSummary.textContent = `Older Years (${older.join(", ")})`;
+        if (older.includes(state.selectedYear)) olderWrap.open = true;
+        older.forEach((yr) => olderEl.appendChild(makeBtn(yr)));
+      } else {
+        olderWrap.style.display = "none";
+      }
+    }
+
+    function renderSummary() {
+      const yr = state.selectedYear;
+      const yrObj = state.byYear[yr] || { days: {}, total: 0 };
+      const activeDays = Object.values(yrObj.days).filter((d) => d.count > 0);
+
+      const monthlyTotals = Array(12).fill(0);
+      Object.values(yrObj.days).forEach((d) => {
+        const m = parseInt(d.date.slice(5, 7), 10) - 1;
+        monthlyTotals[m] += d.count;
+      });
+      const maxVal = Math.max(...monthlyTotals, 0);
+      const peakIdx = monthlyTotals.indexOf(maxVal);
+
+      const allTimeTotal = state.years.reduce((sum, y) => sum + state.byYear[y].total, 0);
+      const yrRepos = getYearRepos(yr);
+
+      document.getElementById("statYear").textContent = yr;
+      document.getElementById("statYearSub").textContent = `${yrRepos.length} active repositories`;
+      document.getElementById("statYearContribs").textContent = yrObj.total;
+      document.getElementById("statActiveDays").textContent = `${activeDays.length} active days`;
+      document.getElementById("statPeakMonth").textContent = maxVal > 0 ? `${MONTHS[peakIdx]} (${maxVal})` : "None";
+      document.getElementById("statPeakSub").textContent = `Highest activity month in ${yr}`;
+      document.getElementById("statAllTime").textContent = allTimeTotal;
+      document.getElementById("statRepoCount").textContent = `${state.repos.length} public repos tracked`;
+      document.getElementById("graphTitle").textContent = `${yr} Contribution Graph & Activity`;
+    }
+
+    function renderHeatmap() {
+      const yr = Number(state.selectedYear);
+      const yrObj = state.byYear[String(yr)] || { days: {} };
+      const monthsRow = document.getElementById("monthsRow");
+      const weeksGrid = document.getElementById("weeksGrid");
+      monthsRow.innerHTML = "<span></span>";
+      weeksGrid.innerHTML = "";
+
+      const jan1 = new Date(Date.UTC(yr, 0, 1));
+      const dec31 = new Date(Date.UTC(yr, 11, 31));
+      const startDate = new Date(jan1);
+      startDate.setUTCDate(jan1.getUTCDate() - jan1.getUTCDay());
+
+      const cur = new Date(startDate);
+      const placedMonths = new Set();
+
+      for (let w = 0; w < 53; w++) {
+        const col = document.createElement("div");
+        col.className = "week-col";
+        let monthLabel = "";
+
+        for (let r = 0; r < 7; r++) {
+          const iso = cur.toISOString().slice(0, 10);
+          const inYear = cur >= jan1 && cur <= dec31;
+          const entry = yrObj.days[iso] || { date: iso, count: 0, level: 0 };
+
+          if (inYear && r === 0 && cur.getUTCDate() <= 7 && !placedMonths.has(cur.getUTCMonth())) {
+            placedMonths.add(cur.getUTCMonth());
+            monthLabel = MONTHS[cur.getUTCMonth()];
+          }
+
+          const cell = document.createElement("button");
+          cell.type = "button";
+          const isSelected = state.selectedDate === iso;
+          const mIdx = cur.getUTCMonth();
+          const dimmedByMonth = state.selectedMonth !== null && mIdx !== state.selectedMonth;
+          cell.className = `day-cell level-${entry.level}${inYear ? "" : " out-of-year"}${isSelected ? " selected" : ""}`;
+          if (dimmedByMonth && inYear) cell.style.opacity = "0.22";
+
+          if (inYear) {
+            const label = entry.count > 0
+              ? `${iso}: ${entry.count} contribution${entry.count === 1 ? "" : "s"}`
+              : `${iso}: No contributions`;
+            cell.addEventListener("mousemove", (e) => showTip(e, label));
+            cell.addEventListener("mouseleave", hideTip);
+            cell.addEventListener("click", () => {
+              state.selectedDate = iso;
+              inspectDate(iso, entry);
+              renderHeatmap();
+            });
+          }
+
+          col.appendChild(cell);
+          cur.setUTCDate(cur.getUTCDate() + 1);
+        }
+
+        const mSpan = document.createElement("span");
+        mSpan.textContent = monthLabel;
+        monthsRow.appendChild(mSpan);
+        weeksGrid.appendChild(col);
+      }
+    }
+
+    function renderMonthlyBars() {
+      const yr = state.selectedYear;
+      const yrObj = state.byYear[yr] || { days: {} };
+      const monthly = Array(12).fill(0);
+      Object.values(yrObj.days).forEach((d) => {
+        const idx = parseInt(d.date.slice(5, 7), 10) - 1;
+        monthly[idx] += d.count;
+      });
+
+      const maxM = Math.max(...monthly, 1);
+      const wrap = document.getElementById("monthlyBars");
+      const clearBtn = document.getElementById("clearMonthBtn");
+      wrap.innerHTML = "";
+      clearBtn.style.display = state.selectedMonth !== null ? "inline-flex" : "none";
+      clearBtn.onclick = () => {
+        state.selectedMonth = null;
+        renderAll();
+      };
+
+      monthly.forEach((cnt, idx) => {
+        const col = document.createElement("div");
+        col.className = "m-col" + (state.selectedMonth === idx ? " active" : "");
+        const h = cnt > 0 ? Math.max(10, Math.round((cnt / maxM) * 68)) : 5;
+        col.innerHTML = `
+          <div class="m-count">${cnt > 0 ? cnt : ""}</div>
+          <div class="m-bar ${cnt === 0 ? "empty" : ""}" style="height:${h}px"></div>
+          <div class="m-label">${MONTHS[idx]}</div>
+        `;
+        col.addEventListener("mousemove", (e) => showTip(e, `${MONTHS[idx]} ${yr}: ${cnt} contributions`));
+        col.addEventListener("mouseleave", hideTip);
+        col.addEventListener("click", () => {
+          state.selectedMonth = state.selectedMonth === idx ? null : idx;
+          state.selectedDate = null;
+          inspectMonth(yr, idx, cnt);
+          renderHeatmap();
+          renderMonthlyBars();
+        });
+        wrap.appendChild(col);
+      });
+    }
+
+    function inspectDate(iso, entry) {
+      const dt = new Date(iso + "T00:00:00Z");
+      const nice = dt.toLocaleDateString("en-US", { weekday: "short", year: "numeric", month: "short", day: "numeric", timeZone: "UTC" });
+      document.getElementById("inspDate").textContent = nice;
+
+      const badge = document.getElementById("inspBadge");
+      badge.textContent = entry.count > 0 ? `${entry.count} contribution${entry.count === 1 ? "" : "s"}` : "No contributions";
+      badge.className = "badge" + (entry.count === 0 ? " zero" : "");
+
+      const monthPrefix = iso.slice(0, 7);
+      const exactRepos = state.repos.filter(
+        (r) => (r.created_at || "").startsWith(iso) || (r.pushed_at || "").startsWith(iso)
+      );
+      const monthRepos = state.repos.filter(
+        (r) => (r.created_at || "").startsWith(monthPrefix) || (r.pushed_at || "").startsWith(monthPrefix)
+      );
+      const shown = exactRepos.length > 0 ? exactRepos : monthRepos;
+
+      document.getElementById("inspSummary").textContent =
+        entry.count > 0
+          ? (exactRepos.length > 0
+              ? `Active repository activity recorded directly on ${iso}:`
+              : `Recorded ${entry.count} contribution(s) on ${iso}. Repositories active during ${MONTHS[parseInt(iso.slice(5, 7), 10) - 1]} ${iso.slice(0, 4)}:`)
+          : `No commits or contributions recorded on ${iso}. Click another highlighted square or month bar to inspect activity.`;
+
+      renderRepoChips(shown);
+    }
+
+    function inspectMonth(yr, mIdx, cnt) {
+      if (state.selectedMonth === null) {
+        inspectYearOverview(yr);
+        return;
+      }
+      const mStr = `${yr}-${String(mIdx + 1).padStart(2, "0")}`;
+      const mRepos = state.repos.filter(
+        (r) => (r.created_at || "").startsWith(mStr) || (r.pushed_at || "").startsWith(mStr)
+      );
+      document.getElementById("inspDate").textContent = `${MONTHS[mIdx]} ${yr}`;
+      const badge = document.getElementById("inspBadge");
+      badge.textContent = `${cnt} contributions`;
+      badge.className = "badge" + (cnt === 0 ? " zero" : "");
+      document.getElementById("inspSummary").textContent =
+        mRepos.length > 0
+          ? `Repositories created or updated in ${MONTHS[mIdx]} ${yr}:`
+          : `Showing ${MONTHS[mIdx]} ${yr} activity on the calendar above.`;
+      renderRepoChips(mRepos);
+    }
+
+    function inspectYearOverview(yr) {
+      const yrObj = state.byYear[yr] || { total: 0 };
+      const yrRepos = getYearRepos(yr);
+      document.getElementById("inspDate").textContent = `${yr} Overview — Click any square for daily details`;
+      const badge = document.getElementById("inspBadge");
+      badge.textContent = `${yrObj.total} contributions`;
+      badge.className = "badge";
+      document.getElementById("inspSummary").textContent = `Repositories created or updated in ${yr} (hover or click any date box above):`;
+      renderRepoChips(yrRepos.slice(0, 8));
+    }
+
+    function renderRepoChips(list) {
+      const box = document.getElementById("inspRepos");
+      box.innerHTML = "";
+      list.forEach((r) => {
+        const a = document.createElement("a");
+        a.className = "repo-chip";
+        a.href = r.html_url;
+        a.target = "_blank";
+        a.rel = "noreferrer";
+        a.textContent = `${r.name}${r.language ? " • " + r.language : ""}`;
+        box.appendChild(a);
+      });
+    }
+
+    function renderAll() {
+      renderYearSelector();
+      renderSummary();
+      renderHeatmap();
+      renderMonthlyBars();
+      if (!state.selectedDate && state.selectedMonth === null) {
+        inspectYearOverview(state.selectedYear);
+      }
+    }
+
+    loadLiveData().catch((err) => {
+      document.getElementById("calStatus").textContent = "Could not load live API (" + err.message + ")";
+    });
+  </script>
+</body>
+</html>

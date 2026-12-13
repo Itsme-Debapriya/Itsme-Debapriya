@@ -39,383 +39,383 @@
   <text x="26" y="140.2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" fill="#94A3B8">Mon</text>
   <text x="26" y="170.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" fill="#94A3B8">Wed</text>
   <text x="26" y="201.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" fill="#94A3B8">Fri</text>
-  <rect x="58.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="58.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="58.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="58.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
+  <rect x="58.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-01</title></rect>
+  <rect x="58.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-02</title></rect>
+  <rect x="58.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-03</title></rect>
+  <rect x="58.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-04</title></rect>
   <text x="73.2" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#94A3B8">Jan</text>
-  <rect x="73.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="73.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="73.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="73.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="73.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="73.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="73.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="88.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="88.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="88.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="88.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="88.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="88.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="88.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="103.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="103.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="103.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="103.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="103.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="103.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="103.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="118.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="118.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="118.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#F9A8D4"/>
-  <rect x="118.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="118.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="118.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="118.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#EC4899"/>
+  <rect x="73.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-05</title></rect>
+  <rect x="73.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-06</title></rect>
+  <rect x="73.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-07</title></rect>
+  <rect x="73.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-08</title></rect>
+  <rect x="73.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-09</title></rect>
+  <rect x="73.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-10</title></rect>
+  <rect x="73.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-11</title></rect>
+  <rect x="88.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-12</title></rect>
+  <rect x="88.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-13</title></rect>
+  <rect x="88.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-14</title></rect>
+  <rect x="88.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-15</title></rect>
+  <rect x="88.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-16</title></rect>
+  <rect x="88.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-17</title></rect>
+  <rect x="88.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-18</title></rect>
+  <rect x="103.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-19</title></rect>
+  <rect x="103.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-20</title></rect>
+  <rect x="103.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-21</title></rect>
+  <rect x="103.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-22</title></rect>
+  <rect x="103.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-23</title></rect>
+  <rect x="103.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-24</title></rect>
+  <rect x="103.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-25</title></rect>
+  <rect x="118.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-26</title></rect>
+  <rect x="118.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-27</title></rect>
+  <rect x="118.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#F9A8D4"><title>2025-01-28: 10 contributions</title></rect>
+  <rect x="118.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-29</title></rect>
+  <rect x="118.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-30</title></rect>
+  <rect x="118.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-01-31</title></rect>
+  <rect x="118.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#EC4899"><title>2025-02-01: 5 contributions</title></rect>
   <text x="134.0" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#94A3B8">Feb</text>
-  <rect x="134.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="134.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="134.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="134.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="134.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="134.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="134.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="149.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="149.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#BE185D"/>
-  <rect x="149.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="149.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="149.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="149.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="149.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="164.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="164.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="164.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="164.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="164.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="164.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="164.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="179.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="179.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="179.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="179.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="179.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="179.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="179.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
+  <rect x="134.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-02</title></rect>
+  <rect x="134.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-03</title></rect>
+  <rect x="134.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-04</title></rect>
+  <rect x="134.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-05</title></rect>
+  <rect x="134.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-06</title></rect>
+  <rect x="134.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-07</title></rect>
+  <rect x="134.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-08</title></rect>
+  <rect x="149.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-09</title></rect>
+  <rect x="149.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#BE185D"><title>2025-02-10: 4 contributions</title></rect>
+  <rect x="149.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-11</title></rect>
+  <rect x="149.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-12</title></rect>
+  <rect x="149.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-13</title></rect>
+  <rect x="149.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-14</title></rect>
+  <rect x="149.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-15</title></rect>
+  <rect x="164.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-16</title></rect>
+  <rect x="164.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-17</title></rect>
+  <rect x="164.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-18</title></rect>
+  <rect x="164.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-19</title></rect>
+  <rect x="164.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-20</title></rect>
+  <rect x="164.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-21</title></rect>
+  <rect x="164.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-22</title></rect>
+  <rect x="179.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-23</title></rect>
+  <rect x="179.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-24</title></rect>
+  <rect x="179.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-25</title></rect>
+  <rect x="179.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-26</title></rect>
+  <rect x="179.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-27</title></rect>
+  <rect x="179.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-02-28</title></rect>
+  <rect x="179.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-01</title></rect>
   <text x="194.8" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#94A3B8">Mar</text>
-  <rect x="194.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="194.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="194.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="194.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="194.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="194.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="194.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="210.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="210.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="210.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="210.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="210.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="210.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="210.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="225.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="225.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="225.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="225.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="225.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="225.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="225.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="240.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="240.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="240.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="240.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="240.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="240.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="240.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="255.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="255.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="255.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="255.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="255.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="255.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="255.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
+  <rect x="194.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-02</title></rect>
+  <rect x="194.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-03</title></rect>
+  <rect x="194.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-04</title></rect>
+  <rect x="194.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-05</title></rect>
+  <rect x="194.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-06</title></rect>
+  <rect x="194.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-07</title></rect>
+  <rect x="194.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-08</title></rect>
+  <rect x="210.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-09</title></rect>
+  <rect x="210.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-10</title></rect>
+  <rect x="210.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-11</title></rect>
+  <rect x="210.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-12</title></rect>
+  <rect x="210.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-13</title></rect>
+  <rect x="210.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-14</title></rect>
+  <rect x="210.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-15</title></rect>
+  <rect x="225.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-16</title></rect>
+  <rect x="225.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-17</title></rect>
+  <rect x="225.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-18</title></rect>
+  <rect x="225.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-19</title></rect>
+  <rect x="225.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-20</title></rect>
+  <rect x="225.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-21</title></rect>
+  <rect x="225.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-22</title></rect>
+  <rect x="240.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-23</title></rect>
+  <rect x="240.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-24</title></rect>
+  <rect x="240.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-25</title></rect>
+  <rect x="240.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-26</title></rect>
+  <rect x="240.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-27</title></rect>
+  <rect x="240.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-28</title></rect>
+  <rect x="240.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-29</title></rect>
+  <rect x="255.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-30</title></rect>
+  <rect x="255.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-03-31</title></rect>
+  <rect x="255.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-01</title></rect>
+  <rect x="255.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-02</title></rect>
+  <rect x="255.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-03</title></rect>
+  <rect x="255.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-04</title></rect>
+  <rect x="255.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-05</title></rect>
   <text x="270.8" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#94A3B8">Apr</text>
-  <rect x="270.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="270.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="270.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="270.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="270.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="270.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="270.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="286.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="286.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="286.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="286.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="286.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="286.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="286.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="301.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="301.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="301.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="301.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="301.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="301.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="301.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="316.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="316.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="316.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="316.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="316.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="316.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="316.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
+  <rect x="270.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-06</title></rect>
+  <rect x="270.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-07</title></rect>
+  <rect x="270.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-08</title></rect>
+  <rect x="270.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-09</title></rect>
+  <rect x="270.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-10</title></rect>
+  <rect x="270.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-11</title></rect>
+  <rect x="270.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-04-12: 2 contributions</title></rect>
+  <rect x="286.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-13</title></rect>
+  <rect x="286.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-14</title></rect>
+  <rect x="286.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-15</title></rect>
+  <rect x="286.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-16</title></rect>
+  <rect x="286.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-17</title></rect>
+  <rect x="286.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-18</title></rect>
+  <rect x="286.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-19</title></rect>
+  <rect x="301.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-20</title></rect>
+  <rect x="301.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-21</title></rect>
+  <rect x="301.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-22</title></rect>
+  <rect x="301.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-23</title></rect>
+  <rect x="301.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-24</title></rect>
+  <rect x="301.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-25</title></rect>
+  <rect x="301.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-26</title></rect>
+  <rect x="316.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-27</title></rect>
+  <rect x="316.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-28</title></rect>
+  <rect x="316.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-29</title></rect>
+  <rect x="316.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-04-30</title></rect>
+  <rect x="316.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-01</title></rect>
+  <rect x="316.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-02</title></rect>
+  <rect x="316.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-03</title></rect>
   <text x="331.6" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#94A3B8">May</text>
-  <rect x="331.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="331.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="331.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="331.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="331.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="331.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="331.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="346.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="346.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="346.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="346.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="346.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="346.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="346.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="362.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="362.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="362.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="362.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="362.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="362.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="362.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="377.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="377.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="377.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="377.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="377.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="377.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="377.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
+  <rect x="331.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-04</title></rect>
+  <rect x="331.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-05</title></rect>
+  <rect x="331.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-06</title></rect>
+  <rect x="331.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-07</title></rect>
+  <rect x="331.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-08</title></rect>
+  <rect x="331.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-09</title></rect>
+  <rect x="331.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-10</title></rect>
+  <rect x="346.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-11</title></rect>
+  <rect x="346.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-12</title></rect>
+  <rect x="346.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-13</title></rect>
+  <rect x="346.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-14</title></rect>
+  <rect x="346.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-15</title></rect>
+  <rect x="346.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-16</title></rect>
+  <rect x="346.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-17</title></rect>
+  <rect x="362.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-18</title></rect>
+  <rect x="362.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-19</title></rect>
+  <rect x="362.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-20</title></rect>
+  <rect x="362.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-21</title></rect>
+  <rect x="362.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-22</title></rect>
+  <rect x="362.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-23</title></rect>
+  <rect x="362.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-24</title></rect>
+  <rect x="377.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-25</title></rect>
+  <rect x="377.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-26</title></rect>
+  <rect x="377.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-27</title></rect>
+  <rect x="377.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-28</title></rect>
+  <rect x="377.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-29</title></rect>
+  <rect x="377.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-30</title></rect>
+  <rect x="377.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-05-31</title></rect>
   <text x="392.4" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#94A3B8">Jun</text>
-  <rect x="392.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="392.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="392.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="392.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="392.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="392.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="392.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="407.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="407.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="407.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="407.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="407.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="407.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="407.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="422.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="422.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="422.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="422.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="422.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="422.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="422.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="438.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="438.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="438.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#EC4899"/>
-  <rect x="438.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="438.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="438.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="438.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="453.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="453.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="453.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="453.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="453.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="453.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="453.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
+  <rect x="392.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-01</title></rect>
+  <rect x="392.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-02</title></rect>
+  <rect x="392.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-03</title></rect>
+  <rect x="392.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-04</title></rect>
+  <rect x="392.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-05</title></rect>
+  <rect x="392.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-06</title></rect>
+  <rect x="392.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-07</title></rect>
+  <rect x="407.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-08</title></rect>
+  <rect x="407.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-09</title></rect>
+  <rect x="407.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-10</title></rect>
+  <rect x="407.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-11</title></rect>
+  <rect x="407.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-12</title></rect>
+  <rect x="407.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-13</title></rect>
+  <rect x="407.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-14</title></rect>
+  <rect x="422.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-15</title></rect>
+  <rect x="422.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-16</title></rect>
+  <rect x="422.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-17</title></rect>
+  <rect x="422.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-18</title></rect>
+  <rect x="422.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-19</title></rect>
+  <rect x="422.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-20</title></rect>
+  <rect x="422.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-21</title></rect>
+  <rect x="438.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-22</title></rect>
+  <rect x="438.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-23</title></rect>
+  <rect x="438.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#EC4899"><title>2025-06-24: 6 contributions</title></rect>
+  <rect x="438.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-06-25: 2 contributions</title></rect>
+  <rect x="438.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-26</title></rect>
+  <rect x="438.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-27</title></rect>
+  <rect x="438.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-28</title></rect>
+  <rect x="453.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-29</title></rect>
+  <rect x="453.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-06-30</title></rect>
+  <rect x="453.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-01</title></rect>
+  <rect x="453.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-02</title></rect>
+  <rect x="453.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-03</title></rect>
+  <rect x="453.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-04</title></rect>
+  <rect x="453.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-05</title></rect>
   <text x="468.4" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#94A3B8">Jul</text>
-  <rect x="468.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="468.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="468.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="468.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#EC4899"/>
-  <rect x="468.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="468.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="468.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="483.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="483.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="483.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="483.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="483.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="483.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="483.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="498.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="498.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="498.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="498.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="498.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="498.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="498.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="514.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="514.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="514.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="514.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="514.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="514.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="514.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
+  <rect x="468.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-06</title></rect>
+  <rect x="468.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-07</title></rect>
+  <rect x="468.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-08</title></rect>
+  <rect x="468.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#EC4899"><title>2025-07-09: 6 contributions</title></rect>
+  <rect x="468.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-07-10: 1 contribution</title></rect>
+  <rect x="468.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-11</title></rect>
+  <rect x="468.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-12</title></rect>
+  <rect x="483.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-13</title></rect>
+  <rect x="483.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-14</title></rect>
+  <rect x="483.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-15</title></rect>
+  <rect x="483.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-16</title></rect>
+  <rect x="483.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-17</title></rect>
+  <rect x="483.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-18</title></rect>
+  <rect x="483.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-19</title></rect>
+  <rect x="498.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-20</title></rect>
+  <rect x="498.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-21</title></rect>
+  <rect x="498.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-22</title></rect>
+  <rect x="498.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-23</title></rect>
+  <rect x="498.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-24</title></rect>
+  <rect x="498.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-25</title></rect>
+  <rect x="498.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-26</title></rect>
+  <rect x="514.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-27</title></rect>
+  <rect x="514.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-28</title></rect>
+  <rect x="514.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-29</title></rect>
+  <rect x="514.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-30</title></rect>
+  <rect x="514.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-07-31</title></rect>
+  <rect x="514.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-01</title></rect>
+  <rect x="514.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-02</title></rect>
   <text x="529.2" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#94A3B8">Aug</text>
-  <rect x="529.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="529.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="529.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="529.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="529.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="529.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="529.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="544.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="544.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="544.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="544.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="544.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="544.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="544.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="559.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="559.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="559.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="559.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="559.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="559.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="559.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="574.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="574.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="574.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="574.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="574.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="574.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="574.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="590.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="590.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="590.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="590.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="590.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="590.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="590.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
+  <rect x="529.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-03</title></rect>
+  <rect x="529.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-04</title></rect>
+  <rect x="529.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-05</title></rect>
+  <rect x="529.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-06</title></rect>
+  <rect x="529.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-07</title></rect>
+  <rect x="529.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-08</title></rect>
+  <rect x="529.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-09</title></rect>
+  <rect x="544.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-10</title></rect>
+  <rect x="544.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-11</title></rect>
+  <rect x="544.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-12</title></rect>
+  <rect x="544.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-13</title></rect>
+  <rect x="544.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-14</title></rect>
+  <rect x="544.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-15</title></rect>
+  <rect x="544.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-16</title></rect>
+  <rect x="559.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-17</title></rect>
+  <rect x="559.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-18</title></rect>
+  <rect x="559.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-19</title></rect>
+  <rect x="559.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-20</title></rect>
+  <rect x="559.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-21</title></rect>
+  <rect x="559.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-22</title></rect>
+  <rect x="559.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-23</title></rect>
+  <rect x="574.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-24</title></rect>
+  <rect x="574.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-25</title></rect>
+  <rect x="574.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-26</title></rect>
+  <rect x="574.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-27</title></rect>
+  <rect x="574.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-28</title></rect>
+  <rect x="574.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-29</title></rect>
+  <rect x="574.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-30</title></rect>
+  <rect x="590.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-08-31</title></rect>
+  <rect x="590.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-01</title></rect>
+  <rect x="590.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-02</title></rect>
+  <rect x="590.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-03</title></rect>
+  <rect x="590.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-04</title></rect>
+  <rect x="590.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-05</title></rect>
+  <rect x="590.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-06</title></rect>
   <text x="605.2" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#94A3B8">Sep</text>
-  <rect x="605.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="605.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="605.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="605.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="605.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="605.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="605.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="620.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="620.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="620.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="620.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="620.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="620.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="620.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="635.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="635.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="635.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="635.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="635.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="635.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="635.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="650.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="650.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="650.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="650.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="650.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="650.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="650.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
+  <rect x="605.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-07</title></rect>
+  <rect x="605.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-08</title></rect>
+  <rect x="605.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-09</title></rect>
+  <rect x="605.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-10</title></rect>
+  <rect x="605.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-11</title></rect>
+  <rect x="605.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-12</title></rect>
+  <rect x="605.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-13</title></rect>
+  <rect x="620.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-14</title></rect>
+  <rect x="620.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-15</title></rect>
+  <rect x="620.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-16</title></rect>
+  <rect x="620.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-17</title></rect>
+  <rect x="620.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-18</title></rect>
+  <rect x="620.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-19</title></rect>
+  <rect x="620.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-20</title></rect>
+  <rect x="635.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-21</title></rect>
+  <rect x="635.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-22</title></rect>
+  <rect x="635.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-23</title></rect>
+  <rect x="635.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-24</title></rect>
+  <rect x="635.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-25</title></rect>
+  <rect x="635.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-26</title></rect>
+  <rect x="635.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-27</title></rect>
+  <rect x="650.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-28</title></rect>
+  <rect x="650.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-29</title></rect>
+  <rect x="650.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-09-30</title></rect>
+  <rect x="650.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-01</title></rect>
+  <rect x="650.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-02</title></rect>
+  <rect x="650.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-03</title></rect>
+  <rect x="650.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-04</title></rect>
   <text x="666.0" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#94A3B8">Oct</text>
-  <rect x="666.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="666.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="666.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="666.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="666.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="666.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="666.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="681.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="681.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="681.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="681.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="681.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="681.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="681.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="696.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="696.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="696.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="696.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="696.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="696.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="696.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="711.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="711.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="711.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="711.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="711.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="711.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="711.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
+  <rect x="666.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-05</title></rect>
+  <rect x="666.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-06</title></rect>
+  <rect x="666.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-07</title></rect>
+  <rect x="666.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-10-08: 2 contributions</title></rect>
+  <rect x="666.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-09</title></rect>
+  <rect x="666.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-10-10: 1 contribution</title></rect>
+  <rect x="666.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-11</title></rect>
+  <rect x="681.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-12</title></rect>
+  <rect x="681.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-13</title></rect>
+  <rect x="681.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-10-14: 2 contributions</title></rect>
+  <rect x="681.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-10-15: 1 contribution</title></rect>
+  <rect x="681.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-10-16: 1 contribution</title></rect>
+  <rect x="681.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-17</title></rect>
+  <rect x="681.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-18</title></rect>
+  <rect x="696.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-19</title></rect>
+  <rect x="696.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-10-20: 1 contribution</title></rect>
+  <rect x="696.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-21</title></rect>
+  <rect x="696.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-10-22: 2 contributions</title></rect>
+  <rect x="696.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-23</title></rect>
+  <rect x="696.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-10-24: 1 contribution</title></rect>
+  <rect x="696.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-10-25: 2 contributions</title></rect>
+  <rect x="711.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-26</title></rect>
+  <rect x="711.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-10-27: 1 contribution</title></rect>
+  <rect x="711.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-28</title></rect>
+  <rect x="711.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-29</title></rect>
+  <rect x="711.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-30</title></rect>
+  <rect x="711.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-10-31</title></rect>
+  <rect x="711.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-01</title></rect>
   <text x="726.8" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#94A3B8">Nov</text>
-  <rect x="726.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="726.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="726.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="726.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="726.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="726.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="726.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="742.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="742.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#BE185D"/>
-  <rect x="742.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="742.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="742.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="742.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="742.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#831843"/>
-  <rect x="757.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#EC4899"/>
-  <rect x="757.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#F9A8D4"/>
-  <rect x="757.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="757.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="757.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="757.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="757.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="772.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="772.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="772.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="772.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="772.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="772.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="772.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="787.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="787.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="787.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="787.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="787.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="787.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="787.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
+  <rect x="726.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-02</title></rect>
+  <rect x="726.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-03</title></rect>
+  <rect x="726.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-04</title></rect>
+  <rect x="726.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-05</title></rect>
+  <rect x="726.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-06</title></rect>
+  <rect x="726.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-07</title></rect>
+  <rect x="726.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-11-08: 2 contributions</title></rect>
+  <rect x="742.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-11-09: 1 contribution</title></rect>
+  <rect x="742.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#BE185D"><title>2025-11-10: 3 contributions</title></rect>
+  <rect x="742.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-11-11: 2 contributions</title></rect>
+  <rect x="742.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-12</title></rect>
+  <rect x="742.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-13</title></rect>
+  <rect x="742.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-14</title></rect>
+  <rect x="742.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#831843"><title>2025-11-15: 1 contribution</title></rect>
+  <rect x="757.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#EC4899"><title>2025-11-16: 5 contributions</title></rect>
+  <rect x="757.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#F9A8D4"><title>2025-11-17: 8 contributions</title></rect>
+  <rect x="757.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-18</title></rect>
+  <rect x="757.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-19</title></rect>
+  <rect x="757.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-20</title></rect>
+  <rect x="757.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-21</title></rect>
+  <rect x="757.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-22</title></rect>
+  <rect x="772.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-23</title></rect>
+  <rect x="772.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-24</title></rect>
+  <rect x="772.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-25</title></rect>
+  <rect x="772.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-26</title></rect>
+  <rect x="772.4" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-27</title></rect>
+  <rect x="772.4" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-28</title></rect>
+  <rect x="772.4" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-29</title></rect>
+  <rect x="787.6" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-11-30</title></rect>
+  <rect x="787.6" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-01</title></rect>
+  <rect x="787.6" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-02</title></rect>
+  <rect x="787.6" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-03</title></rect>
+  <rect x="787.6" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-04</title></rect>
+  <rect x="787.6" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-05</title></rect>
+  <rect x="787.6" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-06</title></rect>
   <text x="802.8" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#94A3B8">Dec</text>
-  <rect x="802.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="802.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="802.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="802.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="802.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="802.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="802.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="818.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="818.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="818.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="818.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="818.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="818.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="818.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="833.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="833.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="833.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="833.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="833.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="833.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="833.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="848.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="848.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="848.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
-  <rect x="848.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"/>
+  <rect x="802.8" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-07</title></rect>
+  <rect x="802.8" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-08</title></rect>
+  <rect x="802.8" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-09</title></rect>
+  <rect x="802.8" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-10</title></rect>
+  <rect x="802.8" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-11</title></rect>
+  <rect x="802.8" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-12</title></rect>
+  <rect x="802.8" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-13</title></rect>
+  <rect x="818.0" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-14</title></rect>
+  <rect x="818.0" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-15</title></rect>
+  <rect x="818.0" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-16</title></rect>
+  <rect x="818.0" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-17</title></rect>
+  <rect x="818.0" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-18</title></rect>
+  <rect x="818.0" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-19</title></rect>
+  <rect x="818.0" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-20</title></rect>
+  <rect x="833.2" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-21</title></rect>
+  <rect x="833.2" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-22</title></rect>
+  <rect x="833.2" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-23</title></rect>
+  <rect x="833.2" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-24</title></rect>
+  <rect x="833.2" y="176.8" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-25</title></rect>
+  <rect x="833.2" y="192.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-26</title></rect>
+  <rect x="833.2" y="207.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-27</title></rect>
+  <rect x="848.4" y="116.0" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-28</title></rect>
+  <rect x="848.4" y="131.2" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-29</title></rect>
+  <rect x="848.4" y="146.4" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-30</title></rect>
+  <rect x="848.4" y="161.6" width="11.4" height="11.4" rx="2.6" fill="#1E293B"><title>No contributions on 2025-12-31</title></rect>
   <text x="734" y="235" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" fill="#94A3B8">Less</text>
   <rect x="740" y="226" width="11" height="11" rx="2.4" fill="#1E293B"/>
   <rect x="755" y="226" width="11" height="11" rx="2.4" fill="#831843"/>
