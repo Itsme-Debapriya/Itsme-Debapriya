@@ -335,17 +335,17 @@
   <p align="center">
     <a href="https://github.com/Itsme-Debapriya" target="_blank" rel="noreferrer">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Itsme-Debapriya&show_icons=true&count_private=true&title_color=60a5fa&text_color=cbd5e1&icon_color=f472b6&bg_color=135,0f172a,1e1b4b&border_color=334155&border_radius=16">
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Itsme-Debapriya&show_icons=true&count_private=true&title_color=2563eb&text_color=334155&icon_color=db2777&bg_color=135,f8fafc,eef2ff&border_color=cbd5e1&border_radius=16">
-        <img alt="Debapriya's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Itsme-Debapriya&show_icons=true&count_private=true&title_color=60a5fa&text_color=cbd5e1&icon_color=f472b6&bg_color=135,0f172a,1e1b4b&border_color=334155&border_radius=16" width="48%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Itsme-Debapriya&show_icons=true&count_private=true&title_color=60a5fa&text_color=cbd5e1&icon_color=f472b6&bg_color=135%2C0b1120%2C17153b&border_color=334155&border_radius=16&disable_animations=true">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Itsme-Debapriya&show_icons=true&count_private=true&title_color=2563eb&text_color=1e293b&icon_color=db2777&bg_color=135%2Ceef2f7%2Ce2e8f0&border_color=94a3b8&border_radius=16&disable_animations=true">
+        <img alt="Debapriya's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Itsme-Debapriya&show_icons=true&count_private=true&title_color=60a5fa&text_color=cbd5e1&icon_color=f472b6&bg_color=135%2C0b1120%2C17153b&border_color=334155&border_radius=16&disable_animations=true" width="48%">
       </picture>
     </a>
     &nbsp;
     <a href="https://github.com/Itsme-Debapriya" target="_blank" rel="noreferrer">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Itsme-Debapriya&background=0F172A&border=334155&stroke=334155&ring=60A5FA&fire=F472B6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=60A5FA&sideLabels=94A3B8&dates=64748B&border_radius=16">
-        <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Itsme-Debapriya&background=F8FAFC&border=CBD5E1&stroke=CBD5E1&ring=2563EB&fire=DB2777&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=2563EB&sideLabels=475569&dates=64748B&border_radius=16">
-        <img alt="Debapriya's GitHub Streak" src="https://streak-stats.demolab.com/?user=Itsme-Debapriya&background=0F172A&border=334155&stroke=334155&ring=60A5FA&fire=F472B6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=60A5FA&sideLabels=94A3B8&dates=64748B&border_radius=16" width="48%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Itsme-Debapriya&background=0B1120&border=334155&stroke=334155&ring=60A5FA&fire=F472B6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=94A3B8&border_radius=16&disable_animations=true">
+        <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Itsme-Debapriya&background=E8EDF5&border=94A3B8&stroke=CBD5E1&ring=2563EB&fire=DB2777&currStreakNum=1E293B&sideNums=1E293B&currStreakLabel=2563EB&sideLabels=334155&dates=526075&border_radius=16&disable_animations=true">
+        <img alt="Debapriya's GitHub Streak" src="https://streak-stats.demolab.com/?user=Itsme-Debapriya&background=0B1120&border=334155&stroke=334155&ring=60A5FA&fire=F472B6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=94A3B8&border_radius=16&disable_animations=true" width="48%">
       </picture>
     </a>
   </p>
@@ -353,9 +353,9 @@
   <p align="center">
     <a href="https://github.com/Itsme-Debapriya" target="_blank" rel="noreferrer">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Itsme-Debapriya&langs_count=8&layout=compact&title_color=60a5fa&text_color=cbd5e1&icon_color=f472b6&bg_color=135,0f172a,1e1b4b&border_color=334155&border_radius=16">
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Itsme-Debapriya&langs_count=8&layout=compact&title_color=2563eb&text_color=334155&icon_color=db2777&bg_color=135,f8fafc,eef2ff&border_color=cbd5e1&border_radius=16">
-        <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Itsme-Debapriya&langs_count=8&layout=compact&title_color=60a5fa&text_color=cbd5e1&icon_color=f472b6&bg_color=135,0f172a,1e1b4b&border_color=334155&border_radius=16" width="48%" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Itsme-Debapriya&langs_count=8&layout=compact&title_color=60a5fa&text_color=cbd5e1&icon_color=f472b6&bg_color=135%2C0b1120%2C17153b&border_color=334155&border_radius=16&disable_animations=true">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Itsme-Debapriya&langs_count=8&layout=compact&title_color=2563eb&text_color=1e293b&icon_color=db2777&bg_color=135%2Ceef2f7%2Ce2e8f0&border_color=94a3b8&border_radius=16&disable_animations=true">
+        <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Itsme-Debapriya&langs_count=8&layout=compact&title_color=60a5fa&text_color=cbd5e1&icon_color=f472b6&bg_color=135%2C0b1120%2C17153b&border_color=334155&border_radius=16&disable_animations=true" width="48%">
       </picture>
     </a>
   </p>

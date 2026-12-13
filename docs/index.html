@@ -3,8 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="color-scheme" content="dark light" />
+  <meta name="color-scheme" content="light dark" />
   <title>Debapriya Dey — Live Interactive GitHub Analytics</title>
+  <script>
+    try { localStorage.removeItem("analytics-theme"); } catch (e) {}
+    document.documentElement.setAttribute(
+      "data-theme",
+      window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"
+    );
+  </script>
   <style>
     :root {
       --bg: #070b14;
@@ -56,7 +63,31 @@
         --heatmap-bg: rgba(203, 213, 225, 0.42);
         --tooltip-bg: rgba(15, 23, 42, 0.92);
       }
-      .orb { opacity: 0.22; }
+    }
+
+    [data-theme="light"] {
+      --bg: #dde3ec;
+      --text: #1e293b;
+      --text-soft: #334155;
+      --text-muted: #526075;
+      --glass-bg: linear-gradient(135deg, rgba(241, 244, 249, 0.80), rgba(226, 231, 240, 0.64));
+      --tile-bg: linear-gradient(135deg, rgba(244, 246, 250, 0.84), rgba(229, 234, 242, 0.68));
+      --border: rgba(148, 163, 184, 0.45);
+      --border-soft: rgba(71, 85, 105, 0.14);
+      --shadow: 0 16px 36px rgba(15, 23, 42, 0.10);
+      --blue: #2563eb;
+      --blue-solid: #2563eb;
+      --pink: #db2777;
+      --purple: #7c3aed;
+      --green: #059669;
+      --cyan: #0891b2;
+      --cell-0: rgba(100, 116, 139, 0.22);
+      --cell-1: #93c5fd;
+      --cell-2: #60a5fa;
+      --cell-3: #2563eb;
+      --cell-4: #1d4ed8;
+      --heatmap-bg: rgba(203, 213, 225, 0.42);
+      --tooltip-bg: rgba(15, 23, 42, 0.92);
     }
 
     * { box-sizing: border-box; }
@@ -85,6 +116,10 @@
       opacity: 0.35;
       animation: float 14s ease-in-out infinite;
     }
+    @media (prefers-color-scheme: light) {
+      .orb { opacity: 0.22; }
+    }
+    [data-theme="light"] .orb { opacity: 0.22; }
     .orb-1 { width: 420px; height: 420px; background: #3b82f6; top: -110px; left: -90px; }
     .orb-2 { width: 460px; height: 460px; background: #ec4899; bottom: -140px; right: -100px; animation-delay: -5s; }
     .orb-3 { width: 340px; height: 340px; background: #8b5cf6; top: 38%; left: 45%; animation-delay: -9s; }
@@ -511,7 +546,7 @@
         <p>Full Stack Web Developer • Data Analyst • Generative AI</p>
       </div>
       <div class="actions">
-        <a class="btn" href="https://github.com/Itsme-Debapriya" target="_blank" rel="noreferrer">← Back to GitHub Profile</a>
+        <a class="btn" href="https://github.com/Itsme-Debapriya">← Back to GitHub Profile</a>
       </div>
     </header>
 
@@ -605,6 +640,20 @@
     const USERNAME = "Itsme-Debapriya";
     const EXTRA_REPOS = ["TeamAurevia6/Aurevia"];
     const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+    // Live sync with system/browser color scheme
+    const lightMedia = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)");
+    const syncSystemTheme = (matches) => {
+      document.documentElement.setAttribute("data-theme", matches ? "light" : "dark");
+    };
+    if (lightMedia) {
+      syncSystemTheme(lightMedia.matches);
+      if (lightMedia.addEventListener) {
+        lightMedia.addEventListener("change", (e) => syncSystemTheme(e.matches));
+      } else if (lightMedia.addListener) {
+        lightMedia.addListener((e) => syncSystemTheme(e.matches));
+      }
+    }
 
     const state = {
       byYear: {},
