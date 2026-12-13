@@ -1,3 +1,4 @@
+// Live GitHub contribution & repository analytics dashboard
 const USERNAME = "Itsme-Debapriya";
 const EXTRA_REPOS = ["TeamAurevia6/Aurevia"];
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
