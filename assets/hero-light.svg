@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" fill="none">
+  <defs>
+    <filter id="heroBlur_light" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="48"/>
+    </filter>
+    <filter id="heroShadow_light" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#020617" flood-opacity="0.12"/>
+    </filter>
+    <linearGradient id="heroGlass_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.84"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.54"/>
+    </linearGradient>
+    <linearGradient id="heroRim_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="nameGrad_light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#DB2777"/>
+    </linearGradient>
+    <linearGradient id="chipGlass_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0.62"/>
+    </linearGradient>
+    <clipPath id="heroClip_light">
+      <rect x="8" y="8" width="884" height="264" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip_light)">
+    <rect x="8" y="8" width="884" height="264" rx="26" fill="#F1F5F9"/>
+    <g filter="url(#heroBlur_light)">
+      <circle cx="170" cy="70" r="140" fill="#60A5FA" fill-opacity="0.34">
+        <animateTransform attributeName="transform" type="translate" values="0 0; 22 -14; 0 0" dur="8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="730" cy="210" r="150" fill="#F472B6" fill-opacity="0.34">
+        <animateTransform attributeName="transform" type="translate" values="0 0; -20 16; 0 0" dur="10s" repeatCount="indefinite"/>
+      </circle>
+      <ellipse cx="470" cy="145" rx="170" ry="95" fill="#A78BFA" fill-opacity="0.24"/>
+    </g>
+    <path d="M8 74 H892 M8 140 H892 M8 206 H892 M180 8 V272 M360 8 V272 M540 8 V272 M720 8 V272" stroke="#0F172A" stroke-opacity="0.05" stroke-width="1"/>
+  </g>
+
+  <g filter="url(#heroShadow_light)">
+    <rect x="24" y="24" width="852" height="232" rx="22" fill="url(#heroGlass_light)" stroke="url(#heroRim_light)" stroke-width="1.5"/>
+    <line x1="48" y1="25.5" x2="852" y2="25.5" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="1"/>
+  </g>
+
+  <g transform="translate(50, 48)">
+    <rect x="0" y="0" width="232" height="30" rx="15" fill="url(#chipGlass_light)" stroke="url(#heroRim_light)" stroke-width="1"/>
+    <circle cx="18" cy="15" r="4.5" fill="#059669">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="32" y="19.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.4" fill="#334155">OPEN TO COLLABORATION</text>
+
+    <rect x="526" y="0" width="274" height="30" rx="15" fill="url(#chipGlass_light)" stroke="url(#heroRim_light)" stroke-width="1"/>
+    <text x="663" y="19.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#2563EB">&lt;INDIA • DEVELOPER, DATA ANALYST /&gt;</text>
+  </g>
+
+  <g transform="translate(52, 114)">
+    <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#334155">Hello World, I'm</text>
+    <text x="0" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="1.2" fill="url(#nameGrad_light)">DEBAPRIYA DEY</text>
+    <text x="2" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#334155">Full Stack Web Developer  •  Data Analyst  •  Generative AI</text>
+  </g>
+
+  <g transform="translate(52, 212)">
+    <rect x="0" y="0" width="174" height="28" rx="14" fill="url(#chipGlass_light)" stroke="url(#heroRim_light)" stroke-width="1"/>
+    <text x="87" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">Full Stack Web Developer</text>
+
+    <rect x="184" y="0" width="112" height="28" rx="14" fill="url(#chipGlass_light)" stroke="url(#heroRim_light)" stroke-width="1"/>
+    <text x="240" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">Data Analyst</text>
+
+    <rect x="306" y="0" width="116" height="28" rx="14" fill="url(#chipGlass_light)" stroke="url(#heroRim_light)" stroke-width="1"/>
+    <text x="364" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">Generative AI</text>
+
+    <rect x="432" y="0" width="132" height="28" rx="14" fill="url(#chipGlass_light)" stroke="url(#heroRim_light)" stroke-width="1"/>
+    <text x="498" y="18" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0F172A">2+ Years Coding</text>
+  </g>
+
+  <!-- Live Rotating Glassmorphic Orbital Sphere Emblem (SMIL animateTransform) -->
+  <g transform="translate(748, 154)">
+    <circle cx="0" cy="0" r="64" fill="url(#chipGlass_light)" stroke="url(#heroRim_light)" stroke-width="1.4"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="9s" repeatCount="indefinite"/>
+      <path d="M 0 -64 A 64 64 0 0 1 55.4 -32" stroke="#0891B2" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M 0 64 A 64 64 0 0 1 -55.4 32" stroke="#DB2777" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="45.2" cy="-45.2" r="5.5" fill="#0891B2"/>
+      <circle cx="-45.2" cy="45.2" r="4.8" fill="#DB2777"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="7s" repeatCount="indefinite"/>
+      <circle cx="0" cy="0" r="50" stroke="#2563EB" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 5"/>
+      <circle cx="0" cy="-50" r="3.4" fill="#7C3AED"/>
+      <circle cx="0" cy="50" r="3.4" fill="#2563EB"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="14s" repeatCount="indefinite"/>
+      <circle cx="0" cy="0" r="36" stroke="#DB2777" stroke-opacity="0.5" stroke-width="1.3" stroke-dasharray="18 8"/>
+    </g>
+    <text x="0" y="8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="24" font-weight="700" fill="url(#nameGrad_light)">
+      &lt;/&gt;
+      <animate attributeName="opacity" values="1;0.7;1" dur="2.6s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>

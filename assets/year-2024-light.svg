@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 286 138" width="286" height="138" fill="none">
+  <defs>
+    <filter id="yBlur_2024_light" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <filter id="yShadow_2024_light" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#020617" flood-opacity="0.12"/>
+    </filter>
+    <linearGradient id="yGlass_2024_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.84"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.54"/>
+    </linearGradient>
+    <linearGradient id="yRim_2024_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="yClip_2024_light">
+      <rect x="4" y="4" width="278" height="130" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#yClip_2024_light)">
+    <rect x="4" y="4" width="278" height="130" rx="18" fill="#F1F5F9"/>
+    <g filter="url(#yBlur_2024_light)">
+      <circle cx="220" cy="30" r="65" fill="#2563EB" fill-opacity="0.34"/>
+    </g>
+    <rect x="6" y="6" width="274" height="126" rx="16" fill="url(#yGlass_2024_light)" stroke="url(#yRim_2024_light)" stroke-width="1.3" filter="url(#yShadow_2024_light)"/>
+  </g>
+
+  <text x="22" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#0F172A">2024</text>
+  <rect x="164" y="20" width="100" height="22" rx="11" fill="#2563EB" fill-opacity="0.18" stroke="#2563EB" stroke-opacity="0.5" stroke-width="0.9"/>
+  <text x="214" y="35" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#2563EB">FOUNDATION</text>
+
+  <text x="22" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#2563EB">22 <tspan font-size="12.5" font-weight="600" fill="#334155">contributions</tspan></text>
+
+  <rect x="22" y="84" width="242" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="22" y="84" width="73" height="8" rx="4" fill="#2563EB"/>
+
+  <text x="22" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#334155">4 Repos • Top Dec (12)</text>
+  <text x="264" y="114" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#2563EB">GitHub -&gt;</text>
+</svg>

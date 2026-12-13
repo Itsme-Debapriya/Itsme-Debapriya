@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 46" width="162" height="46" fill="none">
+  <defs>
+    <filter id="sBlur_light_4" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <linearGradient id="sGlass_light_4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="sRim_light_4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.70"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="sClip_light_4">
+      <rect x="2" y="2" width="158" height="42" rx="21"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#sClip_light_4)">
+    <rect x="2" y="2" width="158" height="42" rx="21" fill="#F1F5F9"/>
+    <g filter="url(#sBlur_light_4)">
+      <circle cx="28" cy="23" r="26" fill="#EF4444" fill-opacity="0.42"/>
+    </g>
+    <rect x="2" y="2" width="158" height="42" rx="21" fill="url(#sGlass_light_4)" stroke="url(#sRim_light_4)" stroke-width="1.3"/>
+  </g>
+  <svg x="18" y="12" width="22" height="22" viewBox="0 0 24 24"><g fill="#EA4335"><title>Gmail</title><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></g></svg>
+  <text x="50" y="27.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Email Me</text>
+</svg>

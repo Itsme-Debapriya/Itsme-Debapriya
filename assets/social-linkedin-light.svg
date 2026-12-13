@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 46" width="162" height="46" fill="none">
+  <defs>
+    <filter id="sBlur_light_0" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <linearGradient id="sGlass_light_0" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="sRim_light_0" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A66C2" stop-opacity="0.70"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="sClip_light_0">
+      <rect x="2" y="2" width="158" height="42" rx="21"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#sClip_light_0)">
+    <rect x="2" y="2" width="158" height="42" rx="21" fill="#F1F5F9"/>
+    <g filter="url(#sBlur_light_0)">
+      <circle cx="28" cy="23" r="26" fill="#0A66C2" fill-opacity="0.42"/>
+    </g>
+    <rect x="2" y="2" width="158" height="42" rx="21" fill="url(#sGlass_light_0)" stroke="url(#sRim_light_0)" stroke-width="1.3"/>
+  </g>
+  <svg x="18" y="12" width="22" height="22" viewBox="0 0 128 128"><path fill="#0076b2" d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3z"/><path fill="#fff" d="M21.06 48.73h18.11V107H21.06zm9.06-29a10.5 10.5 0 11-10.5 10.49 10.5 10.5 0 0110.5-10.49M50.53 48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75v32H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53z"/></svg>
+  <text x="50" y="27.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">LinkedIn</text>
+</svg>

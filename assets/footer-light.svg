@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 58" width="900" height="58" fill="none">
+  <defs>
+    <filter id="fBlur_light" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <linearGradient id="fGlass_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.84"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.54"/>
+    </linearGradient>
+    <linearGradient id="fRim_light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#DB2777" stop-opacity="0.45"/>
+    </linearGradient>
+    <clipPath id="fClip_light">
+      <rect x="4" y="4" width="892" height="50" rx="25"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fClip_light)">
+    <rect x="4" y="4" width="892" height="50" rx="25" fill="#F1F5F9"/>
+    <g filter="url(#fBlur_light)">
+      <circle cx="140" cy="29" r="65" fill="#60A5FA" fill-opacity="0.32"/>
+      <circle cx="760" cy="29" r="65" fill="#F472B6" fill-opacity="0.32"/>
+    </g>
+    <rect x="4" y="4" width="892" height="50" rx="25" fill="url(#fGlass_light)" stroke="url(#fRim_light)" stroke-width="1.2"/>
+  </g>
+  <text x="32" y="33.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">Crafted by <tspan fill="#0F172A" font-weight="700">Debapriya Dey</tspan> • Open Profile Source Repository</text>
+  <text x="868" y="33.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#2563EB">Itsme-Debapriya/Itsme-Debapriya -&gt;</text>
+</svg>

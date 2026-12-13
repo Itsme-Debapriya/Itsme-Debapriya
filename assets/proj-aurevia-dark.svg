@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 436 172" width="436" height="172" fill="none">
+  <defs>
+    <filter id="pBlur_dark_0" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="34"/>
+    </filter>
+    <filter id="pShadow_dark_0" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#020617" flood-opacity="0.45"/>
+    </filter>
+    <linearGradient id="pGlass_dark_0" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="pTile_dark_0" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="pRim_dark_0" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.10"/>
+    </linearGradient>
+    <clipPath id="pClip_dark_0">
+      <rect x="4" y="4" width="428" height="164" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#pClip_dark_0)">
+    <rect x="4" y="4" width="428" height="164" rx="18" fill="#0B1120"/>
+    <g filter="url(#pBlur_dark_0)">
+      <circle cx="360" cy="36" r="90" fill="#EC4899" fill-opacity="0.38"/>
+      <circle cx="70" cy="145" r="75" fill="#3B82F6" fill-opacity="0.25"/>
+    </g>
+  </g>
+
+  <g filter="url(#pShadow_dark_0)">
+    <rect x="10" y="10" width="416" height="152" rx="16" fill="url(#pGlass_dark_0)" stroke="url(#pRim_dark_0)" stroke-width="1.2"/>
+    <line x1="28" y1="11.2" x2="408" y2="11.2" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1"/>
+  </g>
+
+  <g transform="translate(24, 28)">
+    <path d="M2 3.5A1.5 1.5 0 0 1 3.5 2h4.379a1.5 1.5 0 0 1 1.06.44l1.122 1.12A1.5 1.5 0 0 0 11.12 4H16.5A1.5 1.5 0 0 1 18 5.5v8a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 2 13.5v-10Z" stroke="#60A5FA" stroke-width="1.6" fill="none"/>
+    <text x="26" y="13.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Aurevia</text>
+
+    <circle cx="322" cy="9" r="4.5" fill="#F472B6"/>
+    <text x="332" y="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#CBD5E1">Final Year</text>
+  </g>
+
+  <text x="24" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Unified real-time community ecosystem with User</text>
+  <text x="24" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">Frontend, Admin Analytics Dashboard &amp; Backend.</text>
+
+  <rect x="24" y="128" width="93.0" height="24" rx="12" fill="url(#pTile_dark_0)" stroke="url(#pRim_dark_0)" stroke-width="0.9"/><text x="70.5" y="144" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#CBD5E1">Final Year</text><rect x="125.0" y="128" width="93.0" height="24" rx="12" fill="url(#pTile_dark_0)" stroke="url(#pRim_dark_0)" stroke-width="0.9"/><text x="171.5" y="144" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#CBD5E1">JavaScript</text><rect x="226.0" y="128" width="93.0" height="24" rx="12" fill="url(#pTile_dark_0)" stroke="url(#pRim_dark_0)" stroke-width="0.9"/><text x="272.5" y="144" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#CBD5E1">Full-Stack</text>
+  <text x="408" y="144" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#60A5FA">Repo -&gt;</text>
+</svg>

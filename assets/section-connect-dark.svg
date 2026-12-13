@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 52" width="900" height="52" fill="none">
+  <defs>
+    <linearGradient id="secGlass_connect_dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="secRim_connect_dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="secLine_connect_dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#F472B6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="8" width="336" height="36" rx="18" fill="url(#secGlass_connect_dark)" stroke="url(#secRim_connect_dark)" stroke-width="1.2"/>
+  <circle cx="24" cy="26" r="4.5" fill="#60A5FA"/>
+  <text x="38" y="30.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="0.4" fill="#F8FAFC">Connect With Me</text>
+  <text x="322" y="29.5" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#F472B6">SOCIALS</text>
+  <line x1="352" y1="26" x2="896" y2="26" stroke="url(#secLine_connect_dark)" stroke-width="1.5"/>
+</svg>

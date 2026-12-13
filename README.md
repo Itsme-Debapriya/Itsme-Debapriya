@@ -1,84 +1,419 @@
-![MasterHead](https://camo.githubusercontent.com/730beff67b68cddb97a1e755ed600cc6468f5ee5af58a573875891e8f501b05f/687474703a2f2f70726f70756c736976652e696e2f6173736574732f696d672f736572766963652d69636f6e2f7765622e676966)
+<!-- Hero Name Card (Dark / Light Auto-Switch + Live Rotating Orbital Emblem) -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img alt="Debapriya Dey — Full Stack Web Developer, Data Analyst & Generative AI" src="./assets/hero-dark.svg" width="100%">
+  </picture>
+</div>
 
-# <img src="images/wave.gif" alt="Hi" height="45" width="45"/> Hello World, I'm DEBAPRIYA DEY
+<br/>
 
-[![](https://readme-typing-svg.herokuapp.com/?lines=Full-stack%20Developer;Experienced%20Software%20Developer;2%2B%20years%20of%20Coding%20Experience;Language%20Independent;Always%20learning%20new%20things&font=Poppins&center=true&width=440&height=45&color=3382ed&size=22&pause=1000)](https://github.com/Itsme-Debapriya)
-<h3 align="center">A passionate MERN Stack developer</h3>
-<h3 align="center">Lifelong Learner from India</h3>
+<!-- Section: About Me -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-about-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/section-about-light.svg">
+    <img alt="About Me" src="./assets/section-about-dark.svg" width="100%">
+  </picture>
+</div>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Itsme-Debapriya&label=Profile%20views&color=0e75b6&style=flat" alt="Itsme-Debapriya" /> </p>
+<br/>
 
-<p align="left"> 
-	<a href="https://www.linkedin.com/in/debapriya-dey-4012a62b5/" target="blank">
-		<img src="https://img.shields.io/twitter/follow/Debapriya Dey ?logo=twitter&style=for-the-badge" alt="Debapriya" />
-	</a> 
-</p>
+<!-- Responsive About Me: Scales automatically with screen width & built-in transparent gap -->
+<img align="left" src="./assets/coding-girl-live.svg" width="38%" alt="Live Coding & Analytics Workspace" />
 
-## 😀 About Me
-<img align="right" alt="Coding" width="300" src="https://cdnb.artstation.com/p/assets/images/images/028/991/999/original/anna-havrylyukh-.gif?1596125112">
+<h3><img src="./images/wave.gif" alt="Hi" width="28" height="28" /> Hi, I'm Debapriya Dey!</h3>
 
-- 🔭 My newest side project is currently still in progress mode 🤫
-
-- 🔭 I’m currently working on **a Book-Store website**
-
-- 🌱 I’m currently learning **⚡ MERN Stack** , **🌐 Web Development** , **🖌️ UI/UX Design** , **🤖 Machine Learning** , **☁️ Cloud Computing**
-
-<!-- - 🤝 I’m looking for help with ** website** -->
-
-- 💬 Ask me about **Full-Stack**
-
-- 📫 How to reach me **debapriyadeysrp@gmail.com**
-
-- ⚡ Fun fact **🖥️ I talk to my code. Sometimes it talks back… with errors.**
-
-## 🤝 Connect with me:
-<p align="center">
-	<a href="https://www.linkedin.com/in/debapriya-dey-4012a62b5/" target="blank"><img align="center" src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" alt="Debapriya Dey" width="160" /></a>
-	<a href="https://www.instagram.com/debapriya_dey_official" target="blank"><img align="center" src="https://user-images.githubusercontent.com/74038190/235294013-a33e5c43-a01c-43f6-b44d-a406d8b4ab75.gif" alt="Debapriya Dey" width="150" /></a>
-	<a href="https://leetcode.com/u/itsme-debapriya/" target="blank"><img align="center" src="https://img.icons8.com/?size=100&id=9L16NypUzu38&format=png&color=000000" alt="Debapriya_Dey" width="120" /></a>
-</p>
-
-
-## 🖥️ Languages and Tools:
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="45" height="45"/> </a> 
-<a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="45" height="45"/> </a> 
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="45" height="45"/> </a> 
-<a href="https://expressjs.com" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="45" height="45"/> </a> 
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="45" height="45"/> </a> 
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="45" height="45"/> </a> 
-<a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="45" height="45"/> </a> 
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45"/> </a> 
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="45" height="45"/> </a> 
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="45" height="45"/> </a> 
-<a href="https://nodejs.org" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="45" height="45"/> </a> 
-<a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="45" height="45"/> </a> 
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45"/> </a> 
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="45" height="45"/> </a> 
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> 
-<img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="45" height="45"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="45" height="45"/> </a> 
-</p>
-
-
-## 📊 GitHub Stats:
-
-<a align="center" href="https://github.com/Itsme-Debapriya"><img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=Itsme-Debapriya&stroke=ec4899&background=0d1117&ring=3382ed&fire=3382ed&currStreakNum=ec4899&currStreakLabel=3382ed&sideNums=ec4899&sideLabels=ec4899&dates=ec4899&hide_border=true" /></a>
-<a align="center" href="https://github.com/Itsme-Debapriya"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=Itsme-Debapriya&show_icons=true&hide=&count_private=true&title_color=3382ed&text_color=ec4899&icon_color=3382ed&bg_color=0d1117&hide_border=true&show_icons=true" alt="DEBAPRIYA's GitHub stats" /></a>
-<a align="center" href="https://github.com/Itsme-Debapriya">
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Itsme-Debapriya&langs_count=8&layout=compact&title_color=3382ed&text_color=ec4899&icon_color=3382ed&bg_color=0d1117&hide_border=true&show_icons=true"/>
+<a href="https://github.com/Itsme-Debapriya" target="_blank" rel="noreferrer">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Web+Developer;Data+Analyst+(Excel+%26+Python);Generative+AI+Explorer;MERN+Stack+%26+Next.js+Developer;Building+Ecommerce-Performance-Dashboard&font=Poppins&center=false&vCenter=true&width=440&height=36&color=60A5FA&size=19&pause=1000">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Web+Developer;Data+Analyst+(Excel+%26+Python);Generative+AI+Explorer;MERN+Stack+%26+Next.js+Developer;Building+Ecommerce-Performance-Dashboard&font=Poppins&center=false&vCenter=true&width=440&height=36&color=2563EB&size=19&pause=1000">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Web+Developer;Data+Analyst+(Excel+%26+Python);Generative+AI+Explorer;MERN+Stack+%26+Next.js+Developer;Building+Ecommerce-Performance-Dashboard&font=Poppins&center=false&vCenter=true&width=440&height=36&color=60A5FA&size=19&pause=1000" width="58%" alt="Typing animation" />
+  </picture>
 </a>
+
+<p>
+  Passionate <b>Full Stack Web Developer</b>, <b>Data Analyst</b> &amp; <b>Generative AI</b> explorer from <b>India</b> with <b>2+ years of coding experience</b> — building modern glassmorphic web apps, turning raw <b>Excel data</b> into KPIs, and exploring <b>Generative AI</b>.
+</p>
+
+<p>
+  📊 <b>Building:</b> <a href="https://github.com/Itsme-Debapriya/Ecommerce-Performance-Dashboard" target="_blank" rel="noreferrer">Ecommerce-Performance-Dashboard</a> (Excel Data, Power Query &amp; KPIs)<br/>
+  🎓 <b>Final Year Project:</b> <a href="https://github.com/TeamAurevia6/Aurevia" target="_blank" rel="noreferrer">Aurevia</a> — Real-time community ecosystem<br/>
+  🤖 <b>Exploring:</b> <b>Data Analytics</b>, <b>Generative AI</b>, <b>Gemini</b> &amp; <b>MERN Stack</b>
+</p>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Itsme-Debapriya&label=Views&color=2563eb&style=for-the-badge" height="26" alt="Profile Views" />
+  <a href="https://github.com/Itsme-Debapriya?tab=followers" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/github/followers/Itsme-Debapriya?label=Followers&logo=github&style=for-the-badge&color=7c3aed" height="26" alt="Followers" />
+  </a>
+  <a href="https://github.com/Itsme-Debapriya/Itsme-Debapriya" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Profile-Repo-EC4899?style=for-the-badge&logo=github&logoColor=white" height="26" alt="Profile Repository" />
+  </a>
+</p>
+
+<br clear="left"/>
+<br/>
+
+<!-- Profile Snapshot Card (Below Image & Intro) -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg">
+    <img alt="Profile Snapshot & Developer Config" src="./assets/about-dark.svg" width="100%">
+  </picture>
+</div>
+
+<br/><br/>
+
+<!-- Section: Languages & Tools (Category Selector Dropdowns with Hint) -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/section-stack-light.svg">
+    <img alt="Languages & Tools" src="./assets/section-stack-dark.svg" width="100%">
+  </picture>
+</div>
+
+<p align="right">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hint-stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hint-stack-light.svg">
+    <img alt="Hint: Click any category below to expand" src="./assets/hint-stack-dark.svg" width="360">
+  </picture>
+</p>
+
+<details open>
+  <summary><b>💻 Tech Stack — Frontend, Backend, Core Languages &amp; Dev Tools</b></summary>
+  <br/>
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-tech-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stack-tech-light.svg">
+      <img alt="Tech Stack — React, Next.js, TypeScript, Node.js, Express, MongoDB, Three.js, Python, Java, C, Git, GitHub, Linux, VS Code, Antigravity" src="./assets/stack-tech-dark.svg" width="100%">
+    </picture>
+  </div>
+</details>
+
+<details>
+  <summary><b>📊 Data Analytics — MS Excel, Power Query, PivotTables, Pandas &amp; KPIs</b></summary>
+  <br/>
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-analytics-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stack-analytics-light.svg">
+      <img alt="Data Analytics — MS Excel, Power Query, PivotTables, Data Cleaning, Pandas, Python, Jupyter, KPI Dashboards" src="./assets/stack-analytics-dark.svg" width="100%">
+    </picture>
+  </div>
+</details>
+
+<details>
+  <summary><b>🤖 AI &amp; Generative AI — Gemini AI, Gen AI, Prompt Design &amp; AI Tooling</b></summary>
+  <br/>
+  <div align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-ai-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/stack-ai-light.svg">
+      <img alt="AI & Generative AI — Gemini AI, OpenAI / Gen AI, Prompt Design, AI Workflows, Python, Jupyter, Antigravity, VS Code" src="./assets/stack-ai-dark.svg" width="100%">
+    </picture>
+  </div>
+</details>
+
+<br/>
+
+<!-- Section: Featured Projects -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-projects-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/section-projects-light.svg">
+    <img alt="Featured Projects" src="./assets/section-projects-dark.svg" width="100%">
+  </picture>
+
+  <p align="center">
+    <a href="https://github.com/TeamAurevia6/Aurevia" target="_blank" rel="noreferrer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-aurevia-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/proj-aurevia-light.svg">
+        <img alt="Aurevia — Final Year Project" src="./assets/proj-aurevia-dark.svg" width="48%">
+      </picture>
+    </a>
+    &nbsp;
+    <a href="https://github.com/Itsme-Debapriya/Ecommerce-Performance-Dashboard" target="_blank" rel="noreferrer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-ecommerce-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/proj-ecommerce-light.svg">
+        <img alt="Ecommerce-Performance-Dashboard — Excel Analytics" src="./assets/proj-ecommerce-dark.svg" width="48%">
+      </picture>
+    </a>
+  </p>
+
+  <p align="center">
+    <a href="https://github.com/Itsme-Debapriya/3D_Portfolio" target="_blank" rel="noreferrer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-portfolio-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/proj-portfolio-light.svg">
+        <img alt="3D_Portfolio" src="./assets/proj-portfolio-dark.svg" width="48%">
+      </picture>
+    </a>
+    &nbsp;
+    <a href="https://github.com/Itsme-Debapriya/NexoVate" target="_blank" rel="noreferrer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-nexovate-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/proj-nexovate-light.svg">
+        <img alt="NexoVate" src="./assets/proj-nexovate-dark.svg" width="48%">
+      </picture>
+    </a>
+  </p>
+
+  <p align="center">
+    <a href="https://github.com/Itsme-Debapriya/INNER_INK-E-DIARY-PERSONAL-" target="_blank" rel="noreferrer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-innerink-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/proj-innerink-light.svg">
+        <img alt="Inner Ink Personal E-Diary" src="./assets/proj-innerink-dark.svg" width="48%">
+      </picture>
+    </a>
+    &nbsp;
+    <a href="https://github.com/Itsme-Debapriya/E-Commerece-Book_Store_Web_app" target="_blank" rel="noreferrer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/proj-bookstore-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/proj-bookstore-light.svg">
+        <img alt="E-Commerce Book Store Web App" src="./assets/proj-bookstore-dark.svg" width="48%">
+      </picture>
+    </a>
+  </p>
+</div>
+
+<br/>
+
+<!-- Section: GitHub Analytics -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/section-stats-light.svg">
+    <img alt="GitHub Analytics" src="./assets/section-stats-dark.svg" width="100%">
+  </picture>
+
+<!-- AUTO-ANALYTICS:START -->
+  <p align="center">
+    <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2024-01-01&to=2024-12-31" target="_blank" rel="noreferrer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/year-2024-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/year-2024-light.svg">
+        <img alt="2024 GitHub Contributions — 22" src="./assets/year-2024-dark.svg" width="31%">
+      </picture>
+    </a>
+    &nbsp;
+    <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2025-01-01&to=2025-12-31" target="_blank" rel="noreferrer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/year-2025-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/year-2025-light.svg">
+        <img alt="2025 GitHub Contributions — 72" src="./assets/year-2025-dark.svg" width="31%">
+      </picture>
+    </a>
+    &nbsp;
+    <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2026-01-01&to=2026-12-31" target="_blank" rel="noreferrer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/year-2026-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/year-2026-light.svg">
+        <img alt="2026 GitHub Contributions — 26" src="./assets/year-2026-dark.svg" width="31%">
+      </picture>
+    </a>
+  </p>
+</div>
+
+<!-- Yearly Graph & Exact Activity Dates (Left) + GitHub-Style Year Selector Pills (Right, Max 3 Direct + Archive List) -->
+<table width="100%">
+  <tr>
+    <td width="76%" valign="top">
+      <p align="right">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/hint-analytics-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/hint-analytics-light.svg">
+          <img alt="Hint: Click any year below for graph and dates" src="./assets/hint-analytics-dark.svg" width="360">
+        </picture>
+      </p>
+      <details open>
+        <summary><b>📅 2026 — Graph &amp; What I Built (26 Contributions • Active)</b></summary>
+        <br/>
+        <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2026-01-01&to=2026-12-31" target="_blank" rel="noreferrer">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="./assets/year-detail-2026-dark.svg">
+            <source media="(prefers-color-scheme: light)" srcset="./assets/year-detail-2026-light.svg">
+            <img alt="2026 Yearly Graph &amp; Monthly Activity" src="./assets/year-detail-2026-dark.svg" width="100%">
+          </picture>
+        </a>
+        <ul>
+          <li><b>2026-01-08:</b> Created <code>INNER_INK-E-DIARY-PERSONAL-</code> (JavaScript)</li>
+          <li><b>2026-06-01:</b> Created <code>TeamAurevia6/Aurevia</code> (JavaScript)</li>
+          <li><b>2026-12-11:</b> Created <code>Ecommerce-Performance-Dashboard</code> (Excel Data)</li>
+          <li><b>2026-09-16:</b> Updated <code>3D_Portfolio</code> (TypeScript)</li>
+        </ul>
+      </details>
+      <details>
+        <summary><b>📅 2025 — Graph &amp; What I Built (72 Contributions • Peak Year)</b></summary>
+        <br/>
+        <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2025-01-01&to=2025-12-31" target="_blank" rel="noreferrer">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="./assets/year-detail-2025-dark.svg">
+            <source media="(prefers-color-scheme: light)" srcset="./assets/year-detail-2025-light.svg">
+            <img alt="2025 Yearly Graph &amp; Monthly Activity" src="./assets/year-detail-2025-dark.svg" width="100%">
+          </picture>
+        </a>
+        <ul>
+          <li><b>2025-01-28:</b> Created <code>TO-DO-LIST</code> (JavaScript)</li>
+          <li><b>2025-01-28:</b> Created <code>TIC-TAC-TOE</code> (JavaScript)</li>
+          <li><b>2025-01-28:</b> Created <code>STOP_WATCH</code> (JavaScript)</li>
+          <li><b>2025-02-01:</b> Created <code>quiz-app-main</code> (JavaScript)</li>
+          <li><b>2025-02-10:</b> Created <code>Eduverse-main</code> (HTML)</li>
+          <li><b>2025-04-12:</b> Created <code>Theatre_ticket_booking</code> (JavaScript)</li>
+        </ul>
+      </details>
+      <details>
+        <summary><b>📅 2024 — Graph &amp; What I Built (22 Contributions • Foundation)</b></summary>
+        <br/>
+        <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2024-01-01&to=2024-12-31" target="_blank" rel="noreferrer">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="./assets/year-detail-2024-dark.svg">
+            <source media="(prefers-color-scheme: light)" srcset="./assets/year-detail-2024-light.svg">
+            <img alt="2024 Yearly Graph &amp; Monthly Activity" src="./assets/year-detail-2024-dark.svg" width="100%">
+          </picture>
+        </a>
+        <ul>
+          <li><b>2024-08-01:</b> Created <code>IBM-CLOUD</code> (GitHub)</li>
+          <li><b>2024-12-12:</b> Created <code>Registration_Form</code> (CSS)</li>
+          <li><b>2024-12-15:</b> Created <code>Itsme-Debapriya</code> (GitHub)</li>
+          <li><b>2024-12-25:</b> Created <code>Responsive_Landing_Page</code> (HTML)</li>
+        </ul>
+      </details>
+    </td>
+    <td width="24%" valign="top" align="center">
+      <b>🗓️ Select Year</b>
+      <br/><br/>
+      <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2026-01-01&to=2026-12-31" target="_blank" rel="noreferrer">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-year-2026-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/pill-year-2026-light.svg">
+          <img alt="2026 GitHub Graph" src="./assets/pill-year-2026-dark.svg" width="100%">
+        </picture>
+      </a>
+      <br/><br/>
+      <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2025-01-01&to=2025-12-31" target="_blank" rel="noreferrer">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-year-2025-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/pill-year-2025-light.svg">
+          <img alt="2025 GitHub Graph" src="./assets/pill-year-2025-dark.svg" width="100%">
+        </picture>
+      </a>
+      <br/><br/>
+      <a href="https://github.com/Itsme-Debapriya?tab=overview&from=2024-01-01&to=2024-12-31" target="_blank" rel="noreferrer">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/pill-year-2024-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="./assets/pill-year-2024-light.svg">
+          <img alt="2024 GitHub Graph" src="./assets/pill-year-2024-dark.svg" width="100%">
+        </picture>
+      </a>
+      <br/><br/>
+      <sub>Total tracked (2024–2026): <b>120 contributions</b> across <b>19 repos</b>.</sub>
+    </td>
+  </tr>
+</table>
+<!-- AUTO-ANALYTICS:END -->
+
+<br/>
+
+<div align="center">
+  <!-- Live Overall Stats, Streak & Top Languages -->
+  <p align="center">
+    <a href="https://github.com/Itsme-Debapriya" target="_blank" rel="noreferrer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Itsme-Debapriya&show_icons=true&count_private=true&title_color=60a5fa&text_color=cbd5e1&icon_color=f472b6&bg_color=135,0f172a,1e1b4b&border_color=334155&border_radius=16">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Itsme-Debapriya&show_icons=true&count_private=true&title_color=2563eb&text_color=334155&icon_color=db2777&bg_color=135,f8fafc,eef2ff&border_color=cbd5e1&border_radius=16">
+        <img alt="Debapriya's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Itsme-Debapriya&show_icons=true&count_private=true&title_color=60a5fa&text_color=cbd5e1&icon_color=f472b6&bg_color=135,0f172a,1e1b4b&border_color=334155&border_radius=16" width="48%" />
+      </picture>
+    </a>
+    &nbsp;
+    <a href="https://github.com/Itsme-Debapriya" target="_blank" rel="noreferrer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Itsme-Debapriya&background=0F172A&border=334155&stroke=334155&ring=60A5FA&fire=F472B6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=60A5FA&sideLabels=94A3B8&dates=64748B&border_radius=16">
+        <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=Itsme-Debapriya&background=F8FAFC&border=CBD5E1&stroke=CBD5E1&ring=2563EB&fire=DB2777&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=2563EB&sideLabels=475569&dates=64748B&border_radius=16">
+        <img alt="Debapriya's GitHub Streak" src="https://streak-stats.demolab.com/?user=Itsme-Debapriya&background=0F172A&border=334155&stroke=334155&ring=60A5FA&fire=F472B6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=60A5FA&sideLabels=94A3B8&dates=64748B&border_radius=16" width="48%" />
+      </picture>
+    </a>
+  </p>
+
+  <p align="center">
+    <a href="https://github.com/Itsme-Debapriya" target="_blank" rel="noreferrer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Itsme-Debapriya&langs_count=8&layout=compact&title_color=60a5fa&text_color=cbd5e1&icon_color=f472b6&bg_color=135,0f172a,1e1b4b&border_color=334155&border_radius=16">
+        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Itsme-Debapriya&langs_count=8&layout=compact&title_color=2563eb&text_color=334155&icon_color=db2777&bg_color=135,f8fafc,eef2ff&border_color=cbd5e1&border_radius=16">
+        <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Itsme-Debapriya&langs_count=8&layout=compact&title_color=60a5fa&text_color=cbd5e1&icon_color=f472b6&bg_color=135,0f172a,1e1b4b&border_color=334155&border_radius=16" width="48%" />
+      </picture>
+    </a>
+  </p>
+</div>
+
+<br/>
+
+<!-- Section: Connect With Me -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/section-connect-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/section-connect-light.svg">
+    <img alt="Connect With Me" src="./assets/section-connect-dark.svg" width="100%">
+  </picture>
+
+  <p align="center">
+    <a href="https://www.linkedin.com/in/debapriya-dey-4012a62b5/" target="_blank" rel="noreferrer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/social-linkedin-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/social-linkedin-light.svg">
+        <img alt="LinkedIn" src="./assets/social-linkedin-dark.svg" height="44">
+      </picture>
+    </a>
+    &nbsp;
+    <a href="https://github.com/Itsme-Debapriya" target="_blank" rel="noreferrer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/social-github-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/social-github-light.svg">
+        <img alt="GitHub" src="./assets/social-github-dark.svg" height="44">
+      </picture>
+    </a>
+    &nbsp;
+    <a href="https://leetcode.com/u/itsme-debapriya/" target="_blank" rel="noreferrer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/social-leetcode-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/social-leetcode-light.svg">
+        <img alt="LeetCode" src="./assets/social-leetcode-dark.svg" height="44">
+      </picture>
+    </a>
+    &nbsp;
+    <a href="https://www.instagram.com/itz_jhilik13?gwpx=NXFzOXpkNDg4bHNp" target="_blank" rel="noreferrer">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/social-instagram-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/social-instagram-light.svg">
+        <img alt="Instagram" src="./assets/social-instagram-dark.svg" height="44">
+      </picture>
+    </a>
+    &nbsp;
+    <a href="mailto:debapriyadeysrp@gmail.com">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/social-gmail-dark.svg">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/social-gmail-light.svg">
+        <img alt="Email Me" src="./assets/social-gmail-dark.svg" height="44">
+      </picture>
+    </a>
+  </p>
+
+  <br/>
+
+  <!-- Profile Repository Link Footer -->
+  <a href="https://github.com/Itsme-Debapriya/Itsme-Debapriya" target="_blank" rel="noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+      <img alt="Open Profile Repository — Itsme-Debapriya/Itsme-Debapriya" src="./assets/footer-dark.svg" width="100%">
+    </picture>
+  </a>
+</div>

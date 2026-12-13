@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 268" width="900" height="268" fill="none">
+  <defs>
+    <filter id="aboutBlur_light" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="45"/>
+    </filter>
+    <filter id="aboutShadow_light" x="-8%" y="-8%" width="116%" height="124%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#020617" flood-opacity="0.12"/>
+    </filter>
+    <linearGradient id="aboutGlass_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.84"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.54"/>
+    </linearGradient>
+    <linearGradient id="aboutRim_light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="aboutClip_light">
+      <rect x="4" y="4" width="892" height="260" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#aboutClip_light)">
+    <rect x="4" y="4" width="892" height="260" rx="22" fill="#F1F5F9"/>
+    <g filter="url(#aboutBlur_light)">
+      <circle cx="140" cy="210" r="120" fill="#60A5FA" fill-opacity="0.34"/>
+      <circle cx="770" cy="60" r="125" fill="#F472B6" fill-opacity="0.34"/>
+    </g>
+  </g>
+
+  <g filter="url(#aboutShadow_light)">
+    <rect x="18" y="18" width="540" height="232" rx="18" fill="url(#aboutGlass_light)" stroke="url(#aboutRim_light)" stroke-width="1.3"/>
+    <line x1="38" y1="19.3" x2="538" y2="19.3" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="1"/>
+  </g>
+
+  <text x="40" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.4" fill="#2563EB">PROFILE SNAPSHOT</text>
+  <line x1="40" y1="56" x2="536" y2="56" stroke="#0F172A" stroke-opacity="0.10" stroke-width="1"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">
+    <circle cx="44" cy="78" r="3.5" fill="#059669"/>
+    <text x="56" y="82" font-weight="700" fill="#0F172A">Building:</text>
+    <text x="118" y="82" fill="#334155">Ecommerce-Performance-Dashboard (Excel Analytics)</text>
+
+    <circle cx="44" cy="108" r="3.5" fill="#2563EB"/>
+    <text x="56" y="112" font-weight="700" fill="#0F172A">Learning:</text>
+    <text x="120" y="112" fill="#334155">Excel Data Analytics, Generative AI &amp; MERN Stack</text>
+
+    <circle cx="44" cy="138" r="3.5" fill="#7C3AED"/>
+    <text x="56" y="142" font-weight="700" fill="#0F172A">Ask Me:</text>
+    <text x="112" y="142" fill="#334155">Full Stack Web Dev, Data Analyst &amp; Generative AI</text>
+
+    <circle cx="44" cy="168" r="3.5" fill="#DB2777"/>
+    <text x="56" y="172" font-weight="700" fill="#0F172A">Final Year:</text>
+    <text x="128" y="172" fill="#334155">Aurevia — Real-time Community Ecosystem (TeamAurevia6)</text>
+
+    <circle cx="44" cy="198" r="3.5" fill="#0891B2"/>
+    <text x="56" y="202" font-weight="700" fill="#0F172A">Reach Me:</text>
+    <text x="122" y="202" fill="#2563EB">debapriyadeysrp@gmail.com</text>
+
+    <circle cx="44" cy="228" r="3.5" fill="#D97706"/>
+    <text x="56" y="232" font-weight="700" fill="#0F172A">Fun Fact:</text>
+    <text x="118" y="232" fill="#334155">I talk to my code. Sometimes it talks back... with errors.</text>
+  </g>
+
+  <g filter="url(#aboutShadow_light)">
+    <rect x="574" y="18" width="308" height="232" rx="18" fill="url(#aboutGlass_light)" stroke="url(#aboutRim_light)" stroke-width="1.3"/>
+    <line x1="594" y1="19.3" x2="862" y2="19.3" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="1"/>
+  </g>
+
+  <circle cx="598" cy="40" r="5" fill="#EF4444"/>
+  <circle cx="615" cy="40" r="5" fill="#F59E0B"/>
+  <circle cx="632" cy="40" r="5" fill="#10B981"/>
+  <text x="860" y="44" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#64748B">debapriya.ts</text>
+  <line x1="594" y1="56" x2="862" y2="56" stroke="#0F172A" stroke-opacity="0.10" stroke-width="1"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5">
+    <text x="594" y="82" fill="#7C3AED">const <tspan fill="#2563EB">developer</tspan> <tspan fill="#64748B">=</tspan> <tspan fill="#0F172A">&#123;</tspan></text>
+    <text x="606" y="106" fill="#64748B">role: <tspan fill="#059669">"Full Stack, Data &amp; AI"</tspan>,</text>
+    <text x="606" y="130" fill="#64748B">stack: <tspan fill="#DB2777">["MERN", "Excel"]</tspan>,</text>
+    <text x="606" y="154" fill="#64748B">ai: <tspan fill="#0891B2">["Generative AI", "Gemini"]</tspan>,</text>
+    <text x="606" y="178" fill="#64748B">project: <tspan fill="#059669">"Aurevia"</tspan>,</text>
+    <text x="606" y="202" fill="#64748B">ide: <tspan fill="#2563EB">"Antigravity IDE"</tspan></text>
+    <text x="594" y="226" fill="#0F172A">&#125;;</text>
+  </g>
+</svg>
