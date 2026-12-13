@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
   <title>Debapriya Dey — Live Interactive GitHub Analytics</title>
   <style>
     :root {
@@ -26,31 +27,36 @@
       --cell-2: #2563eb;
       --cell-3: #3b82f6;
       --cell-4: #60a5fa;
+      --heatmap-bg: rgba(15, 23, 42, 0.16);
       --tooltip-bg: rgba(15, 23, 42, 0.92);
     }
 
-    [data-theme="light"] {
-      --bg: #eef2ff;
-      --text: #0f172a;
-      --text-soft: #334155;
-      --text-muted: #64748b;
-      --glass-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.55));
-      --tile-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(248, 250, 252, 0.68));
-      --border: rgba(255, 255, 255, 0.95);
-      --border-soft: rgba(15, 23, 42, 0.1);
-      --shadow: 0 18px 40px rgba(15, 23, 42, 0.1);
-      --blue: #2563eb;
-      --blue-solid: #2563eb;
-      --pink: #db2777;
-      --purple: #7c3aed;
-      --green: #059669;
-      --cyan: #0891b2;
-      --cell-0: rgba(148, 163, 184, 0.24);
-      --cell-1: #bfdbfe;
-      --cell-2: #60a5fa;
-      --cell-3: #2563eb;
-      --cell-4: #1e40af;
-      --tooltip-bg: rgba(15, 23, 42, 0.92);
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #dde3ec;
+        --text: #1e293b;
+        --text-soft: #334155;
+        --text-muted: #526075;
+        --glass-bg: linear-gradient(135deg, rgba(241, 244, 249, 0.80), rgba(226, 231, 240, 0.64));
+        --tile-bg: linear-gradient(135deg, rgba(244, 246, 250, 0.84), rgba(229, 234, 242, 0.68));
+        --border: rgba(148, 163, 184, 0.45);
+        --border-soft: rgba(71, 85, 105, 0.14);
+        --shadow: 0 16px 36px rgba(15, 23, 42, 0.10);
+        --blue: #2563eb;
+        --blue-solid: #2563eb;
+        --pink: #db2777;
+        --purple: #7c3aed;
+        --green: #059669;
+        --cyan: #0891b2;
+        --cell-0: rgba(100, 116, 139, 0.22);
+        --cell-1: #93c5fd;
+        --cell-2: #60a5fa;
+        --cell-3: #2563eb;
+        --cell-4: #1d4ed8;
+        --heatmap-bg: rgba(203, 213, 225, 0.42);
+        --tooltip-bg: rgba(15, 23, 42, 0.92);
+      }
+      .orb { opacity: 0.22; }
     }
 
     * { box-sizing: border-box; }
@@ -233,11 +239,8 @@
       overflow-x: auto;
       padding: 14px;
       border-radius: 16px;
-      background: rgba(15, 23, 42, 0.16);
+      background: var(--heatmap-bg);
       border: 1px solid var(--border-soft);
-    }
-    [data-theme="light"] .heatmap-scroll {
-      background: rgba(255, 255, 255, 0.55);
     }
 
     .months-row {
@@ -322,21 +325,22 @@
     }
     .monthly-bars {
       display: grid;
-      grid-template-columns: repeat(12, 1fr);
+      grid-template-columns: repeat(12, minmax(0, 1fr));
       gap: 8px;
       align-items: end;
-      height: 112px;
-      padding: 12px 10px 6px;
+      min-height: 132px;
+      padding: 16px 14px 16px;
       border-radius: 16px;
       background: var(--tile-bg);
       border: 1px solid var(--border-soft);
+      overflow-x: auto;
     }
     .m-col {
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: flex-end;
-      height: 100%;
+      min-height: 98px;
       cursor: pointer;
     }
     .m-count {
@@ -507,7 +511,6 @@
         <p>Full Stack Web Developer • Data Analyst • Generative AI</p>
       </div>
       <div class="actions">
-        <button class="btn" id="themeToggle" type="button">☀️ Light Mode</button>
         <a class="btn" href="https://github.com/Itsme-Debapriya" target="_blank" rel="noreferrer">← Back to GitHub Profile</a>
       </div>
     </header>
@@ -602,21 +605,6 @@
     const USERNAME = "Itsme-Debapriya";
     const EXTRA_REPOS = ["TeamAurevia6/Aurevia"];
     const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-
-    // Theme handling (respects system preference + manual toggle)
-    const root = document.documentElement;
-    const themeBtn = document.getElementById("themeToggle");
-    const savedTheme = localStorage.getItem("analytics-theme");
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    const applyTheme = (mode) => {
-      root.setAttribute("data-theme", mode);
-      themeBtn.textContent = mode === "dark" ? "☀️ Light Mode" : "🌙 Dark Mode";
-      localStorage.setItem("analytics-theme", mode);
-    };
-    applyTheme(savedTheme || (prefersDark ? "dark" : "light"));
-    themeBtn.addEventListener("click", () => {
-      applyTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark");
-    });
 
     const state = {
       byYear: {},
