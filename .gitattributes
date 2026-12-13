@@ -1,2 +1,2 @@
 docs/** linguist-documentation=false
-docs/index.html linguist-detectable=true
+docs/** linguist-detectable=true
